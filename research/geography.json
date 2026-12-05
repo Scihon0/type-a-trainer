@@ -1,0 +1,1181 @@
+[
+  {
+    "id": "geo-001",
+    "topic": "geography",
+    "sub": "Provinces",
+    "type": "mc",
+    "q": "How many provinces does Cambodia have, not counting the capital Phnom Penh?",
+    "choices": [
+      "24",
+      "23",
+      "25",
+      "20"
+    ],
+    "answer": "24",
+    "explain": "Cambodia has 25 first-level divisions: 24 provinces plus the autonomous municipality of Phnom Penh.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-002",
+    "topic": "geography",
+    "sub": "Provinces",
+    "type": "mc",
+    "q": "Which is Cambodia's newest province?",
+    "choices": [
+      "Tbong Khmum",
+      "Pailin",
+      "Kep",
+      "Oddar Meanchey"
+    ],
+    "answer": "Tbong Khmum",
+    "explain": "Tbong Khmum was created by a royal decree dated 31 December 2013.",
+    "source": "https://en.wikipedia.org/wiki/Tbong_Khmum_province",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-003",
+    "topic": "geography",
+    "sub": "Provinces",
+    "type": "short",
+    "q": "In what year was Tbong Khmum province created?",
+    "answer": "2013",
+    "accept": [
+      "2013"
+    ],
+    "explain": "A royal decree dated 31 December 2013 split it off from Kampong Cham.",
+    "source": "https://en.wikipedia.org/wiki/Tbong_Khmum_province",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-004",
+    "topic": "geography",
+    "sub": "Provinces",
+    "type": "mc",
+    "q": "Tbong Khmum province was split off from which province?",
+    "choices": [
+      "Kampong Cham",
+      "Kratie",
+      "Prey Veng",
+      "Kampong Thom"
+    ],
+    "answer": "Kampong Cham",
+    "explain": "Kampong Cham was divided in two along the Mekong River; the land east of the river became Tbong Khmum.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Tbong_Khmum_province",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-005",
+    "topic": "geography",
+    "sub": "Provinces",
+    "type": "short",
+    "q": "Which Cambodian province is the largest by area?",
+    "answer": "Mondulkiri",
+    "accept": [
+      "Mondulkiri",
+      "Mondul Kiri",
+      "Mondolkiri",
+      "Mondulkiri province"
+    ],
+    "explain": "Mondulkiri covers about 14,288 km² but has one of the smallest populations.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-006",
+    "topic": "geography",
+    "sub": "Provinces",
+    "type": "mc",
+    "q": "Which province is the second largest by area, after Mondulkiri?",
+    "choices": [
+      "Kampong Thom",
+      "Preah Vihear",
+      "Battambang",
+      "Pursat"
+    ],
+    "answer": "Kampong Thom",
+    "explain": "Kampong Thom covers about 13,814 km², just ahead of Preah Vihear (13,788 km²).",
+    "source": "https://en.wikipedia.org/wiki/Kampong_Thom_province",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "geo-007",
+    "topic": "geography",
+    "sub": "Provinces",
+    "type": "short",
+    "q": "Which is the smallest Cambodian province by area?",
+    "answer": "Kep",
+    "accept": [
+      "Kep",
+      "Kep province",
+      "Krong Kep"
+    ],
+    "explain": "Kep covers only about 336 km²; Pailin (about 803 km²) is the next smallest province.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-008",
+    "topic": "geography",
+    "sub": "Provinces",
+    "type": "mc",
+    "q": "Which province completely surrounds the capital, Phnom Penh?",
+    "choices": [
+      "Kandal",
+      "Kampong Speu",
+      "Takeo",
+      "Prey Veng"
+    ],
+    "answer": "Kandal",
+    "explain": "Kandal wraps all the way around Phnom Penh; its capital Ta Khmau is just south of the city.",
+    "source": "https://en.wikipedia.org/wiki/Kandal_province",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-009",
+    "topic": "geography",
+    "sub": "Provinces",
+    "type": "mc",
+    "q": "Poipet, one of Cambodia's busiest border crossings into Thailand, is in which province?",
+    "choices": [
+      "Banteay Meanchey",
+      "Battambang",
+      "Oddar Meanchey",
+      "Pailin"
+    ],
+    "answer": "Banteay Meanchey",
+    "explain": "Poipet is in the west of Banteay Meanchey and is a major checkpoint for people and goods.",
+    "source": "https://en.wikipedia.org/wiki/Banteay_Meanchey_province",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-010",
+    "topic": "geography",
+    "sub": "Provinces",
+    "type": "mc",
+    "q": "Oudong, a former royal capital, is in which province?",
+    "choices": [
+      "Kampong Speu",
+      "Kandal",
+      "Kampong Chhnang",
+      "Takeo"
+    ],
+    "answer": "Kampong Speu",
+    "explain": "Oudong sits at the foot of Phnom Oudong and served as the capital for more than 250 years until 1866.",
+    "source": "https://en.wikipedia.org/wiki/Kampong_Speu_province",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-011",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Mondulkiri province?",
+    "choices": [
+      "Senmonorom",
+      "Banlung",
+      "Kratie",
+      "Stung Treng"
+    ],
+    "answer": "Senmonorom",
+    "explain": "Senmonorom is in the highlands of the far east, near the Vietnamese border.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-012",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Ratanakiri province?",
+    "choices": [
+      "Banlung",
+      "Senmonorom",
+      "Stung Treng",
+      "Samraong"
+    ],
+    "answer": "Banlung",
+    "explain": "Banlung is the main town of Cambodia's north-eastern corner, bordering Laos and Vietnam.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-013",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Preah Sihanouk province?",
+    "choices": [
+      "Sihanoukville",
+      "Kampot",
+      "Khemarak Phoumin",
+      "Kep"
+    ],
+    "answer": "Sihanoukville",
+    "explain": "Sihanoukville is Cambodia's main deep-water seaport on the Gulf of Thailand.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-014",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Koh Kong province?",
+    "choices": [
+      "Khemarak Phoumin",
+      "Sihanoukville",
+      "Pursat",
+      "Kampot"
+    ],
+    "answer": "Khemarak Phoumin",
+    "explain": "Khemarak Phoumin is often just called Koh Kong town; it is close to the Thai border.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-015",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Oddar Meanchey province?",
+    "choices": [
+      "Samraong",
+      "Serei Saophoan",
+      "Anlong Veng",
+      "Banlung"
+    ],
+    "answer": "Samraong",
+    "explain": "Samraong is in the far north-west, near the Thai border.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-016",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Preah Vihear province?",
+    "choices": [
+      "Preah Vihear (town)",
+      "Stueng Saen",
+      "Samraong",
+      "Stung Treng"
+    ],
+    "answer": "Preah Vihear (town)",
+    "explain": "The provincial capital carries the same name as the province; the town was previously known as Tbeng Meanchey.",
+    "source": "https://en.wikipedia.org/wiki/Tbeng_Meanchey",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2,
+    "note": "Older books call the capital Tbeng Meanchey; today the municipality is named Preah Vihear."
+  },
+  {
+    "id": "geo-017",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "short",
+    "q": "What is the capital of Takeo province?",
+    "answer": "Doun Kaev",
+    "accept": [
+      "Doun Kaev",
+      "Doun Keo",
+      "Daun Keo",
+      "Don Keo",
+      "Doun Kaev municipality"
+    ],
+    "explain": "The town is often simply called Takeo town, but the official municipality name is Doun Kaev.",
+    "source": "https://en.wikipedia.org/wiki/Takeo_province",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-018",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "short",
+    "q": "What is the capital of Kandal province?",
+    "answer": "Ta Khmau",
+    "accept": [
+      "Ta Khmau",
+      "Takhmau",
+      "Ta Khmao",
+      "Takhmao"
+    ],
+    "explain": "Ta Khmau lies just south of Phnom Penh; Kandal surrounds the capital.",
+    "source": "https://en.wikipedia.org/wiki/Kandal_province",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-019",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Kampong Speu province?",
+    "choices": [
+      "Chbar Mon",
+      "Kampong Chhnang",
+      "Ta Khmau",
+      "Doun Kaev"
+    ],
+    "answer": "Chbar Mon",
+    "explain": "Chbar Mon is on National Road 4, the route from Phnom Penh to Sihanoukville.",
+    "source": "https://en.wikipedia.org/wiki/Kampong_Speu_province",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-020",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Kampong Thom province?",
+    "choices": [
+      "Stueng Saen",
+      "Kampong Cham",
+      "Suong",
+      "Preah Vihear (town)"
+    ],
+    "answer": "Stueng Saen",
+    "explain": "The town sits on the banks of the Stung Sen River, which flows into the Tonle Sap.",
+    "source": "https://en.wikipedia.org/wiki/Kampong_Thom_province",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2,
+    "note": "Also spelled Stung Sen or Steung Saen."
+  },
+  {
+    "id": "geo-021",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "short",
+    "q": "What is the capital of Banteay Meanchey province?",
+    "answer": "Serei Saophoan",
+    "accept": [
+      "Serei Saophoan",
+      "Sisophon",
+      "Serei Sophon",
+      "Sereisophon"
+    ],
+    "explain": "Serei Saophoan (commonly called Sisophon) is the capital and largest town; Poipet is the other municipality.",
+    "source": "https://en.wikipedia.org/wiki/Banteay_Meanchey_province",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-022",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "short",
+    "q": "What is the capital of Tbong Khmum province?",
+    "answer": "Suong",
+    "accept": [
+      "Suong",
+      "Suong city",
+      "Suong municipality"
+    ],
+    "explain": "Suong is also the largest town of Cambodia's newest province.",
+    "source": "https://en.wikipedia.org/wiki/Tbong_Khmum_province",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-023",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Battambang province?",
+    "choices": [
+      "Battambang",
+      "Pailin",
+      "Sisophon",
+      "Pursat"
+    ],
+    "answer": "Battambang",
+    "explain": "Battambang town shares the province's name and is one of Cambodia's largest cities.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-024",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Siem Reap province?",
+    "choices": [
+      "Siem Reap",
+      "Samraong",
+      "Stueng Saen",
+      "Serei Saophoan"
+    ],
+    "answer": "Siem Reap",
+    "explain": "Siem Reap town is the gateway to the Angkor temples.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-025",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Kratie province?",
+    "choices": [
+      "Kratie",
+      "Stung Treng",
+      "Suong",
+      "Senmonorom"
+    ],
+    "answer": "Kratie",
+    "explain": "Kratie town is on the Mekong, known for Irrawaddy dolphins nearby.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-026",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Stung Treng province?",
+    "choices": [
+      "Stung Treng",
+      "Banlung",
+      "Kratie",
+      "Preah Vihear (town)"
+    ],
+    "answer": "Stung Treng",
+    "explain": "Stung Treng town lies on the Mekong, not far from the Lao border.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-027",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Kampot province?",
+    "choices": [
+      "Kampot",
+      "Kep",
+      "Sihanoukville",
+      "Doun Kaev"
+    ],
+    "answer": "Kampot",
+    "explain": "Kampot town is on the coast road between Sihanoukville and Kep.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-028",
+    "topic": "geography",
+    "sub": "Provincial capitals",
+    "type": "mc",
+    "q": "What is the capital of Pailin province?",
+    "choices": [
+      "Pailin",
+      "Battambang",
+      "Samraong",
+      "Pursat"
+    ],
+    "answer": "Pailin",
+    "explain": "Pailin is a small province on the Thai border with its capital of the same name.",
+    "source": "https://en.wikipedia.org/wiki/Provinces_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-029",
+    "topic": "geography",
+    "sub": "Borders",
+    "type": "mc",
+    "q": "Which country borders Cambodia to the east and south-east?",
+    "choices": [
+      "Vietnam",
+      "Laos",
+      "Thailand",
+      "Myanmar"
+    ],
+    "answer": "Vietnam",
+    "explain": "Cambodia borders Thailand (west/north-west), Laos (north) and Vietnam (east).",
+    "source": "https://en.wikipedia.org/wiki/Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-030",
+    "topic": "geography",
+    "sub": "Borders",
+    "type": "mc",
+    "q": "Which country borders Cambodia to the north?",
+    "choices": [
+      "Laos",
+      "Vietnam",
+      "Myanmar",
+      "China"
+    ],
+    "answer": "Laos",
+    "explain": "Laos lies to the north; the Mekong flows into Cambodia from Laos.",
+    "source": "https://en.wikipedia.org/wiki/Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-031",
+    "topic": "geography",
+    "sub": "Borders",
+    "type": "mc",
+    "q": "Which country borders Cambodia to the west and north-west?",
+    "choices": [
+      "Thailand",
+      "Laos",
+      "Vietnam",
+      "Malaysia"
+    ],
+    "answer": "Thailand",
+    "explain": "Thailand lies to the west and north-west; the Dangrek Mountains form much of the northern border with it.",
+    "source": "https://en.wikipedia.org/wiki/Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-032",
+    "topic": "geography",
+    "sub": "Borders",
+    "type": "short",
+    "q": "With which neighbouring country does Cambodia share its longest land border?",
+    "answer": "Vietnam",
+    "accept": [
+      "Vietnam",
+      "Viet Nam"
+    ],
+    "explain": "Cambodia's border with Vietnam is well over 1,100 km long, longer than its borders with Thailand or Laos.",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2,
+    "note": "Sources give different lengths (about 1,158 km or 1,228 km), but all agree it is the longest."
+  },
+  {
+    "id": "geo-033",
+    "topic": "geography",
+    "sub": "Borders",
+    "type": "mc",
+    "q": "Cambodia's coastline lies on which body of water?",
+    "choices": [
+      "Gulf of Thailand",
+      "Andaman Sea",
+      "Gulf of Tonkin",
+      "Bay of Bengal"
+    ],
+    "answer": "Gulf of Thailand",
+    "explain": "The south-west coast faces the Gulf of Thailand (Gulf of Siam).",
+    "source": "https://en.wikipedia.org/wiki/Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-034",
+    "topic": "geography",
+    "sub": "Borders",
+    "type": "mc",
+    "q": "Roughly how long is Cambodia's coastline?",
+    "choices": [
+      "About 440 km",
+      "About 1,200 km",
+      "About 100 km",
+      "About 2,500 km"
+    ],
+    "answer": "About 440 km",
+    "explain": "The coast is short and lined with mangroves, peninsulas, beaches and bays.",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2,
+    "note": "Most references give 443 km; some give 435 km or 440 km."
+  },
+  {
+    "id": "geo-035",
+    "topic": "geography",
+    "sub": "Area",
+    "type": "mc",
+    "q": "What is the total area of Cambodia?",
+    "choices": [
+      "About 181,035 km²",
+      "About 236,800 km²",
+      "About 331,200 km²",
+      "About 513,100 km²"
+    ],
+    "answer": "About 181,035 km²",
+    "explain": "Cambodia covers 181,035 km² (69,898 sq mi).",
+    "source": "https://en.wikipedia.org/wiki/Cambodia",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Geography_of_Cambodia",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-036",
+    "topic": "geography",
+    "sub": "Mountains",
+    "type": "short",
+    "q": "What is the highest mountain in Cambodia?",
+    "answer": "Phnom Aural",
+    "accept": [
+      "Phnom Aural",
+      "Phnom Aoral",
+      "Aural",
+      "Mount Aural",
+      "Phnum Aoral"
+    ],
+    "explain": "Phnom Aural is in the eastern Cardamom Mountains.",
+    "source": "https://en.wikipedia.org/wiki/Cambodia",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Phnom_Aural",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-037",
+    "topic": "geography",
+    "sub": "Mountains",
+    "type": "mc",
+    "q": "About how high is Phnom Aural, Cambodia's highest peak?",
+    "choices": [
+      "About 1,810 m",
+      "About 2,810 m",
+      "About 1,080 m",
+      "About 3,140 m"
+    ],
+    "answer": "About 1,810 m",
+    "explain": "Most sources give 1,813 m.",
+    "source": "https://en.wikipedia.org/wiki/Cambodia",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Phnom_Aural",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2,
+    "note": "Sources differ slightly: 1,813 m is most common; some give 1,810 m, and a few older sources give lower figures."
+  },
+  {
+    "id": "geo-038",
+    "topic": "geography",
+    "sub": "Mountains",
+    "type": "mc",
+    "q": "Phnom Aural is part of which mountain range?",
+    "choices": [
+      "Cardamom Mountains",
+      "Dangrek Mountains",
+      "Elephant Mountains",
+      "Annamite Range"
+    ],
+    "answer": "Cardamom Mountains",
+    "explain": "The Cardamom Mountains (Chuor Phnom Kravanh) run through south-west Cambodia.",
+    "km": "ជួរភ្នំក្រវាញ",
+    "source": "https://en.wikipedia.org/wiki/Cardamom_Mountains",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-039",
+    "topic": "geography",
+    "sub": "Mountains",
+    "type": "mc",
+    "q": "Phnom Aural is in which province?",
+    "choices": [
+      "Kampong Speu",
+      "Koh Kong",
+      "Pursat",
+      "Battambang"
+    ],
+    "answer": "Kampong Speu",
+    "explain": "It is in Aoral District of Kampong Speu province.",
+    "source": "https://en.wikipedia.org/wiki/Kampong_Speu_province",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Phnom_Aural",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-040",
+    "topic": "geography",
+    "sub": "Mountains",
+    "type": "mc",
+    "q": "In which part of Cambodia are the Cardamom Mountains?",
+    "choices": [
+      "South-west",
+      "North-east",
+      "North",
+      "East"
+    ],
+    "answer": "South-west",
+    "explain": "The range runs from Koh Kong province on the Gulf of Thailand north-west into Pursat province and Thailand.",
+    "km": "ជួរភ្នំក្រវាញ",
+    "source": "https://en.wikipedia.org/wiki/Cardamom_Mountains",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-041",
+    "topic": "geography",
+    "sub": "Mountains",
+    "type": "mc",
+    "q": "The Dangrek Mountains form a natural border between Cambodia and which country?",
+    "choices": [
+      "Thailand",
+      "Laos",
+      "Vietnam",
+      "Myanmar"
+    ],
+    "answer": "Thailand",
+    "explain": "The range runs about 300 km east-west along Cambodia's northern border; Preah Vihear temple sits on its escarpment.",
+    "km": "ជួរភ្នំដងរែក",
+    "source": "https://en.wikipedia.org/wiki/D%C3%A2ngr%C3%AAk_Mountains",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-042",
+    "topic": "geography",
+    "sub": "Mountains",
+    "type": "mc",
+    "q": "Mount Bokor (about 1,081 m), near the coast in Kampot, belongs to which range?",
+    "choices": [
+      "Elephant Mountains",
+      "Dangrek Mountains",
+      "Cardamom Mountains",
+      "Annamite Range"
+    ],
+    "answer": "Elephant Mountains",
+    "explain": "The Elephant Mountains (Damrei) rise to roughly 500–1,000 m, with Bokor close to the sea.",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "geo-043",
+    "topic": "geography",
+    "sub": "Islands",
+    "type": "mc",
+    "q": "What is Cambodia's largest island?",
+    "choices": [
+      "Koh Kong",
+      "Koh Rong",
+      "Koh Rong Samloem",
+      "Koh Tonsay"
+    ],
+    "answer": "Koh Kong",
+    "explain": "Koh Kong island, in Koh Kong province, is about 105 km².",
+    "source": "https://en.wikipedia.org/wiki/List_of_islands_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-044",
+    "topic": "geography",
+    "sub": "Islands",
+    "type": "mc",
+    "q": "Which is Cambodia's second-largest island, off Sihanoukville?",
+    "choices": [
+      "Koh Rong",
+      "Koh Kong",
+      "Koh Tonsay",
+      "Koh Ta Kiev"
+    ],
+    "answer": "Koh Rong",
+    "explain": "Koh Rong is about 78 km², second only to Koh Kong island (about 105 km²).",
+    "source": "https://en.wikipedia.org/wiki/List_of_islands_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "geo-045",
+    "topic": "geography",
+    "sub": "Mekong",
+    "type": "mc",
+    "q": "Roughly how many kilometres of the Mekong flow through Cambodia?",
+    "choices": [
+      "About 500 km",
+      "About 100 km",
+      "About 1,500 km",
+      "About 4,000 km"
+    ],
+    "answer": "About 500 km",
+    "explain": "The Mekong crosses Cambodia from the Lao border in the north to the Vietnamese border in the south-east.",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2,
+    "note": "Sources give about 486 km or 500 km."
+  },
+  {
+    "id": "geo-046",
+    "topic": "geography",
+    "sub": "Mekong",
+    "type": "short",
+    "q": "The Mekong enters Cambodia from Laos in which province?",
+    "answer": "Stung Treng",
+    "accept": [
+      "Stung Treng",
+      "Steung Treng",
+      "Stoeng Treng"
+    ],
+    "explain": "The Mekong bisects Stung Treng province, whose northern edge is the border with Laos.",
+    "source": "https://en.wikipedia.org/wiki/Stung_Treng_province",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-047",
+    "topic": "geography",
+    "sub": "Mekong",
+    "type": "mc",
+    "q": "At Chaktomuk in Phnom Penh, the Mekong meets which river?",
+    "choices": [
+      "Tonle Sap River",
+      "Sekong River",
+      "Sesan River",
+      "Stung Sen"
+    ],
+    "answer": "Tonle Sap River",
+    "explain": "The Tonle Sap joins the Mekong at Phnom Penh, and the Bassac branches off there too.",
+    "source": "https://en.wikipedia.org/wiki/Chaktomuk",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Mekong",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-048",
+    "topic": "geography",
+    "sub": "Mekong",
+    "type": "mc",
+    "q": "What does the name Chaktomuk, the river junction at Phnom Penh, mean?",
+    "choices": [
+      "Four faces",
+      "Two rivers",
+      "Golden water",
+      "Royal port"
+    ],
+    "answer": "Four faces",
+    "explain": "Chaktomuk is usually rendered as 'four faces', recalling the four faces of Brahma; it was also the city's old name.",
+    "source": "https://en.wikipedia.org/wiki/Chaktomuk",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-049",
+    "topic": "geography",
+    "sub": "Mekong",
+    "type": "short",
+    "q": "Which river branches off the Mekong at Phnom Penh and flows south into Vietnam?",
+    "answer": "Bassac",
+    "accept": [
+      "Bassac",
+      "Bassac River",
+      "Tonle Bassac"
+    ],
+    "explain": "The Bassac starts at the Chaktomuk junction in Phnom Penh.",
+    "source": "https://en.wikipedia.org/wiki/Chaktomuk",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Mekong",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-050",
+    "topic": "geography",
+    "sub": "Mekong",
+    "type": "mc",
+    "q": "The Mekong in which province is famous for its rare Irrawaddy dolphins?",
+    "choices": [
+      "Kratie",
+      "Takeo",
+      "Kampong Chhnang",
+      "Svay Rieng"
+    ],
+    "answer": "Kratie",
+    "explain": "About 140 km of the Mekong runs through Kratie; the dolphins are a major tourist attraction.",
+    "source": "https://en.wikipedia.org/wiki/Krati%C3%A9_province",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-051",
+    "topic": "geography",
+    "sub": "Tonle Sap",
+    "type": "mc",
+    "q": "Tonle Sap is the largest freshwater lake in which region?",
+    "choices": [
+      "Southeast Asia",
+      "East Asia",
+      "South Asia",
+      "Oceania"
+    ],
+    "answer": "Southeast Asia",
+    "explain": "Its area swells from about 2,500–3,000 km² in the dry season to many times that in the rainy season.",
+    "km": "ទន្លេសាប",
+    "source": "https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-052",
+    "topic": "geography",
+    "sub": "Tonle Sap",
+    "type": "mc",
+    "q": "In the rainy season, which way does the Tonle Sap River flow?",
+    "choices": [
+      "From the Mekong into the lake",
+      "From the lake into the Mekong",
+      "Into the Gulf of Thailand",
+      "It stops flowing"
+    ],
+    "answer": "From the Mekong into the lake",
+    "explain": "The swollen Mekong pushes water up the Tonle Sap River into the lake for about half the year; in the dry season it flows back out.",
+    "source": "https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-053",
+    "topic": "geography",
+    "sub": "Tonle Sap",
+    "type": "short",
+    "q": "In what year was the Tonle Sap designated a UNESCO Biosphere Reserve?",
+    "answer": "1997",
+    "accept": [
+      "1997"
+    ],
+    "explain": "It was designated in 1997; a royal decree in 2001 set up its legal management.",
+    "source": "https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2,
+    "note": "It formally joined UNESCO's World Network in 1998 per some sources; 1997 is the designation year most sources give."
+  },
+  {
+    "id": "geo-054",
+    "topic": "geography",
+    "sub": "Tonle Sap",
+    "type": "mc",
+    "q": "Prek Toal, famous for its large waterbird colonies, is a core area of which reserve?",
+    "choices": [
+      "Tonle Sap Biosphere Reserve",
+      "Cardamom National Park",
+      "Phnom Aural Wildlife Sanctuary",
+      "Ream National Park"
+    ],
+    "answer": "Tonle Sap Biosphere Reserve",
+    "explain": "Its three core areas are Prek Toal, Boeng Chhmar and Stung Sen.",
+    "source": "https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-055",
+    "topic": "geography",
+    "sub": "Tonle Sap",
+    "type": "mc",
+    "q": "Prek Toal core area of the Tonle Sap Biosphere Reserve lies in which province?",
+    "choices": [
+      "Battambang",
+      "Kampong Thom",
+      "Siem Reap",
+      "Pursat"
+    ],
+    "answer": "Battambang",
+    "explain": "Prek Toal is in Battambang; the other two core areas, Boeng Chhmar and Stung Sen, are in Kampong Thom.",
+    "source": "https://cambodia.wcs.org/About-Us/Latest-News/articleType/ArticleView/articleId/728/The-Tonle-Sap-Biosphere-Reserve.aspx",
+    "sourceName": "Wildlife Conservation Society Cambodia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "geo-056",
+    "topic": "geography",
+    "sub": "Tonle Sap",
+    "type": "mc",
+    "q": "What does the Khmer name 'Tonle Sap' literally mean?",
+    "choices": [
+      "Fresh river",
+      "Great sea",
+      "Black water",
+      "Long lake"
+    ],
+    "answer": "Fresh river",
+    "explain": "It is usually translated 'Great Lake', but literally means 'fresh (water) river'.",
+    "km": "ទន្លេសាប",
+    "source": "https://en.wikipedia.org/wiki/Tonl%C3%A9_Sap",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "geo-057",
+    "topic": "geography",
+    "sub": "Climate",
+    "type": "mc",
+    "q": "When is Cambodia's rainy season?",
+    "choices": [
+      "May to October",
+      "November to April",
+      "January to March",
+      "July to December"
+    ],
+    "answer": "May to October",
+    "explain": "The rainy season runs roughly May–October and the dry season November–April.",
+    "source": "https://en.wikipedia.org/wiki/Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "geo-058",
+    "topic": "geography",
+    "sub": "Climate",
+    "type": "mc",
+    "q": "Which monsoon brings Cambodia's rainy season?",
+    "choices": [
+      "South-west monsoon",
+      "North-east monsoon",
+      "North-west monsoon",
+      "South-east trade winds"
+    ],
+    "answer": "South-west monsoon",
+    "explain": "The south-west monsoon brings rain from about mid-May; the drier north-east monsoon blows from about November to March.",
+    "source": "https://en.wikipedia.org/wiki/Geography_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "geo-059",
+    "topic": "geography",
+    "sub": "Population",
+    "type": "mc",
+    "q": "According to the 2019 General Population Census, what was Cambodia's population?",
+    "choices": [
+      "About 15.6 million",
+      "About 11.4 million",
+      "About 20.1 million",
+      "About 9.8 million"
+    ],
+    "answer": "About 15.6 million",
+    "explain": "The 2019 census counted 15,552,211 people, up from 13.4 million in 2008.",
+    "source": "https://en.wikipedia.org/wiki/Demographics_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "source2": "https://nis.gov.kh/index.php/en/",
+    "sourceName2": "National Institute of Statistics",
+    "date": null,
+    "level": 2,
+    "note": "2019 census figure. The National Institute of Statistics projects about 17.3 million for 2024."
+  },
+  {
+    "id": "geo-060",
+    "topic": "geography",
+    "sub": "Population",
+    "type": "mc",
+    "q": "In the 2019 census, roughly what share of Cambodia's population was ethnic Khmer?",
+    "choices": [
+      "About 96%",
+      "About 75%",
+      "About 85%",
+      "About 60%"
+    ],
+    "answer": "About 96%",
+    "explain": "The census recorded 95.8% Khmer, slightly down from 96.3% in 2008.",
+    "source": "https://en.wikipedia.org/wiki/Demographics_of_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  }
+]

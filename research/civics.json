@@ -1,0 +1,722 @@
+[
+  {
+    "id": "civ-001",
+    "topic": "civics",
+    "sub": "National values",
+    "type": "mc",
+    "q": "What is the national motto of the Kingdom of Cambodia?",
+    "choices": [
+      "Nation, Religion, King",
+      "Unity, Peace, Progress",
+      "Peace, Independence, Democracy",
+      "Nation, People, Constitution"
+    ],
+    "answer": "Nation, Religion, King",
+    "explain": "It is set out in Article 4 of the Constitution. Exam essays often ask how the three words relate to each other.",
+    "km": "ជាតិ សាសនា ព្រះមហាក្សត្រ",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitution of Cambodia (Constitute Project translation)",
+    "source2": "https://legacy.khsearch.com/qna/2427",
+    "sourceName2": "KhSearch (2013 Phnom Penh top-student exam question)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-002",
+    "topic": "civics",
+    "sub": "Buddhism",
+    "type": "mc",
+    "q": "According to the Constitution, what is the religion of the State?",
+    "choices": [
+      "Buddhism",
+      "Brahmanism (Hinduism)",
+      "Islam",
+      "There is no state religion"
+    ],
+    "answer": "Buddhism",
+    "explain": "Article 43 says Buddhism shall be the religion of the State; the same article guarantees freedom of belief.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitution of Cambodia (Constitute Project translation)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-003",
+    "topic": "civics",
+    "sub": "Buddhism",
+    "type": "mc",
+    "q": "Which school of Buddhism is followed by most Cambodians?",
+    "choices": [
+      "Theravada",
+      "Mahayana",
+      "Vajrayana",
+      "Zen"
+    ],
+    "answer": "Theravada",
+    "explain": "About 97% of Cambodians are Buddhist, almost all Theravada, the same school as in Thailand, Laos, Myanmar and Sri Lanka.",
+    "source": "https://en.wikipedia.org/wiki/Buddhism_in_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-004",
+    "topic": "civics",
+    "sub": "Buddhism",
+    "type": "short",
+    "q": "In which language is the Theravada Buddhist canon (the Tipitaka) written?",
+    "answer": "Pali",
+    "accept": [
+      "Pali",
+      "Pāli"
+    ],
+    "explain": "Many modern Khmer words were coined from Pali and Sanskrit roots.",
+    "source": "https://en.wikipedia.org/wiki/Buddhism_in_Cambodia",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-005",
+    "topic": "civics",
+    "sub": "Buddhism",
+    "type": "mc",
+    "q": "What are the 'Three Jewels' (Triple Gem) of Buddhism?",
+    "choices": [
+      "The Buddha, the Dhamma and the Sangha",
+      "The Buddha, the King and the Nation",
+      "Morality, concentration and wisdom",
+      "Birth, enlightenment and death of the Buddha"
+    ],
+    "answer": "The Buddha, the Dhamma and the Sangha",
+    "explain": "The teacher, his teaching and the community of monks. A 2009 grade-9 top-student exam asked candidates to explain how the three relate.",
+    "source": "https://en.wikipedia.org/wiki/Refuge_(Buddhism)",
+    "sourceName": "Wikipedia",
+    "source2": "https://legacy.khsearch.com/qna/2150",
+    "sourceName2": "KhSearch (2009 grade-9 top-student general culture paper)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-006",
+    "topic": "civics",
+    "sub": "Buddhism",
+    "type": "mc",
+    "q": "Which of these is one of the Five Precepts (Sila 5) that Buddhist lay people follow?",
+    "choices": [
+      "Refrain from alcohol and intoxicating drugs",
+      "Fast on every holy day",
+      "Give alms to monks every morning",
+      "Visit a pagoda once a week"
+    ],
+    "answer": "Refrain from alcohol and intoxicating drugs",
+    "explain": "The five are: no killing, no stealing, no sexual misconduct, no lying, and no intoxicants (Pali: pañcasīla).",
+    "source": "https://en.wikipedia.org/wiki/Five_precepts",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-007",
+    "topic": "civics",
+    "sub": "Buddhism",
+    "type": "mc",
+    "q": "Visak Bochea, a Cambodian public holiday, commemorates which events?",
+    "choices": [
+      "The Buddha's birth, enlightenment and death",
+      "The Buddha's first sermon only",
+      "The start of the Buddhist Lent",
+      "The arrival of Buddhism in Cambodia"
+    ],
+    "answer": "The Buddha's birth, enlightenment and death",
+    "explain": "Known internationally as Vesak; it falls on the full moon of the sixth lunar month (around May).",
+    "km": "វិសាខបូជា",
+    "source": "https://en.wikipedia.org/wiki/Vesak",
+    "sourceName": "Wikipedia",
+    "source2": "https://legacy.khsearch.com/qna/2150",
+    "sourceName2": "KhSearch (2009 top-student exam asked why it is a holiday)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-008",
+    "topic": "civics",
+    "sub": "Buddhism",
+    "type": "mc",
+    "q": "In what year was the Buddhist Institute in Phnom Penh founded?",
+    "choices": [
+      "1930",
+      "1921",
+      "1946",
+      "1953"
+    ],
+    "answer": "1930",
+    "explain": "Founded on 12 May 1930; it is the oldest functioning institution of its kind and publishes Khmer Buddhist texts.",
+    "source": "https://en.wikipedia.org/wiki/Buddhist_Institute_(Cambodia)",
+    "sourceName": "Wikipedia",
+    "source2": "https://www.phnompenhpost.com/national/buddhist-history",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-009",
+    "topic": "civics",
+    "sub": "Khmer language",
+    "type": "short",
+    "q": "How many consonant letters are used in the modern Khmer alphabet?",
+    "answer": "33",
+    "accept": [
+      "33",
+      "thirty-three",
+      "thirty three"
+    ],
+    "explain": "There are 35 consonant symbols historically, but two are obsolete, so modern Khmer uses 33.",
+    "source": "https://en.wikipedia.org/wiki/Khmer_script",
+    "sourceName": "Wikipedia",
+    "source2": "https://seasite.niu.edu/khmer/overview/overview_text.htm",
+    "sourceName2": "SEAsite, Northern Illinois University",
+    "date": null,
+    "level": 1,
+    "note": "Vowel counts differ between sources, so only the consonant number is asked here."
+  },
+  {
+    "id": "civ-010",
+    "topic": "civics",
+    "sub": "Khmer language",
+    "type": "mc",
+    "q": "The Khmer script developed from which older script?",
+    "choices": [
+      "The Pallava script of southern India",
+      "Chinese characters",
+      "The Thai script",
+      "The Arabic script"
+    ],
+    "answer": "The Pallava script of southern India",
+    "explain": "Pallava script was used in southern India and Southeast Asia in the 5th-6th centuries AD; Thai and Lao scripts later developed from Khmer.",
+    "source": "https://en.wikipedia.org/wiki/Khmer_script",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-011",
+    "topic": "civics",
+    "sub": "Khmer language",
+    "type": "mc",
+    "q": "The oldest dated inscription in the Khmer language dates from which year?",
+    "choices": [
+      "611 CE",
+      "802 CE",
+      "1113 CE",
+      "1181 CE"
+    ],
+    "answer": "611 CE",
+    "explain": "Inscription K.557/600 from Angkor Borei is dated Saka 533 = 611 CE. (802 is when Jayavarman II was proclaimed.)",
+    "source": "https://en.wikipedia.org/wiki/Khmer_script",
+    "sourceName": "Wikipedia",
+    "source2": "https://vostokoriens.ru/articles/3432/217156",
+    "sourceName2": "Zakharov, 'The Angkor Borei Inscription K. 557/600' (Vostok Oriens, 2019)",
+    "date": null,
+    "level": 2,
+    "note": "One secondary site gives 612; the scholarly date is 611."
+  },
+  {
+    "id": "civ-012",
+    "topic": "civics",
+    "sub": "Khmer language",
+    "type": "mc",
+    "q": "In which province was the oldest dated Khmer inscription (611 CE) found?",
+    "choices": [
+      "Takeo (Angkor Borei)",
+      "Siem Reap",
+      "Kampong Thom",
+      "Kampot"
+    ],
+    "answer": "Takeo (Angkor Borei)",
+    "explain": "It was found at Angkor Borei district, Takeo province, south of Phnom Penh, an early pre-Angkorian centre.",
+    "source": "https://en.wikipedia.org/wiki/Khmer_script",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-013",
+    "topic": "civics",
+    "sub": "Khmer language",
+    "type": "short",
+    "q": "Which Buddhist monk, later Supreme Patriarch, compiled the standard Khmer dictionary?",
+    "answer": "Chuon Nath",
+    "accept": [
+      "Chuon Nath",
+      "Chuon Nat",
+      "Samdech Chuon Nath",
+      "Jotannano Chuon Nath"
+    ],
+    "explain": "He also wrote the national anthem and led the Mohanikay order until his death in 1969.",
+    "source": "https://en.wikipedia.org/wiki/Chuon_Nath",
+    "sourceName": "Wikipedia",
+    "source2": "https://phnompenhpost.com/post-plus/chuon-nath-guardian-cambodian-culture",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 1,
+    "note": "Sources disagree on which edition was first (1938 vs 1967), so the year is not asked."
+  },
+  {
+    "id": "civ-014",
+    "topic": "civics",
+    "sub": "Khmer language",
+    "type": "mc",
+    "q": "Chuon Nath promoted 'Khmerization': coining new Khmer words from roots in which languages?",
+    "choices": [
+      "Pali and Sanskrit",
+      "French and English",
+      "Chinese and Vietnamese",
+      "Thai and Lao"
+    ],
+    "answer": "Pali and Sanskrit",
+    "explain": "Instead of borrowing French words, he built new terms (for example the word for 'train') from Pali and Sanskrit roots.",
+    "source": "https://en.wikipedia.org/wiki/Chuon_Nath",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-015",
+    "topic": "civics",
+    "sub": "Education",
+    "type": "mc",
+    "q": "What is the structure of Cambodia's 12-year general education system?",
+    "choices": [
+      "6+3+3 (primary, lower secondary, upper secondary)",
+      "5+4+3",
+      "6+2+4",
+      "4+4+4"
+    ],
+    "answer": "6+3+3 (primary, lower secondary, upper secondary)",
+    "explain": "Primary is grades 1-6, lower secondary grades 7-9 and upper secondary grades 10-12; children start grade 1 at age 6.",
+    "source": "https://www.tufs.ac.jp/documents/collaboration/intlaffairs/calm/education_cambodia_en.pdf",
+    "sourceName": "Tokyo University of Foreign Studies, 'Education in Cambodia'",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-016",
+    "topic": "civics",
+    "sub": "Education",
+    "type": "mc",
+    "q": "Under Article 68 of the Constitution, citizens shall receive education for at least how many years?",
+    "choices": [
+      "9 years",
+      "6 years",
+      "12 years",
+      "5 years"
+    ],
+    "answer": "9 years",
+    "explain": "Article 68 also says the State provides free primary and secondary education in public schools.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitution of Cambodia (Constitute Project translation)",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-017",
+    "topic": "civics",
+    "sub": "Education",
+    "type": "short",
+    "q": "What is the common name of the grade 12 national examination in Cambodia?",
+    "answer": "Bac II",
+    "accept": [
+      "Bac II",
+      "Bac 2",
+      "BacII",
+      "Baccalaureate",
+      "Baccalaureate II",
+      "Bac Dub"
+    ],
+    "explain": "Passing it gives the upper-secondary certificate needed for public universities; it is run by MoEYS.",
+    "km": "បាក់ឌុប",
+    "source": "https://cambodianess.com/article/bac-ii-exams-come-with-6-million-price-tag",
+    "sourceName": "Cambodianess",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-018",
+    "topic": "civics",
+    "sub": "Education",
+    "type": "mc",
+    "q": "Who is the Minister of Education, Youth and Sport (as of late 2026)?",
+    "choices": [
+      "Hang Chuon Naron",
+      "Hun Many",
+      "Sok Chenda Sophea",
+      "Chea Vandeth"
+    ],
+    "answer": "Hang Chuon Naron",
+    "explain": "In post since September 2013; in the Hun Manet government he is also a Deputy Prime Minister.",
+    "source": "https://cambodianess.com/article/moeys-to-strengthen-french-language-skills-of-primary-and-secondary-educators",
+    "sourceName": "Cambodianess",
+    "source2": "https://en.wikipedia.org/wiki/Hangchuon_Naron",
+    "sourceName2": "Wikipedia",
+    "date": "2026-09-05",
+    "level": 1
+  },
+  {
+    "id": "civ-019",
+    "topic": "civics",
+    "sub": "Law",
+    "type": "short",
+    "q": "Under Cambodian law, at what age does a person become an adult (age of majority)?",
+    "answer": "18",
+    "accept": [
+      "18",
+      "eighteen"
+    ],
+    "explain": "The Civil Code defines a minor as a person under 18; the age of criminal responsibility is also 18.",
+    "source": "https://www.globalchildexploitationpolicy.org/content/dam/gpp/legal-research/Cambodia%20-%20Legal%20Research.pdf",
+    "sourceName": "Global Child Exploitation Policy (legal research, citing Civil Code Art. 17)",
+    "source2": "https://www.worldlawdigest.com/legal-age/majority/cambodia",
+    "sourceName2": "World Law Digest",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-020",
+    "topic": "civics",
+    "sub": "Law",
+    "type": "mc",
+    "q": "In what year was Cambodia's Labour Law promulgated?",
+    "choices": [
+      "1997",
+      "1993",
+      "2005",
+      "2015"
+    ],
+    "answer": "1997",
+    "explain": "Promulgated on 13 March 1997; it governs relations between employers and workers and allows trade unions and strikes.",
+    "source": "https://sithi.org/laws/1997-03-13-labour-law",
+    "sourceName": "Sithi (Cambodian Center for Human Rights)",
+    "source2": "https://data.opendevelopmentcambodia.net/laws_record/labor-law",
+    "sourceName2": "Open Development Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-021",
+    "topic": "civics",
+    "sub": "Law",
+    "type": "mc",
+    "q": "In what year did Cambodia adopt the Law on the Prevention of Domestic Violence and the Protection of Victims?",
+    "choices": [
+      "2005",
+      "1997",
+      "2010",
+      "2015"
+    ],
+    "answer": "2005",
+    "explain": "Signed by the King on 24 October 2005. Domestic violence is a recurring essay topic in general-culture exams.",
+    "source": "https://sithi.org/laws/2005-10-24-law-on-the-prevention-of-domestic-violence-and-the-protection-of-victims",
+    "sourceName": "Sithi (Cambodian Center for Human Rights)",
+    "source2": "https://www.un.org/womenwatch/daw/cedaw/cedaw34/responses/KHMResponseEnglish.pdf",
+    "sourceName2": "UN CEDAW report (Cambodia)",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-022",
+    "topic": "civics",
+    "sub": "Road safety",
+    "type": "mc",
+    "q": "In what year was Cambodia's current Road Traffic Law passed?",
+    "choices": [
+      "2015",
+      "2007",
+      "2010",
+      "2019"
+    ],
+    "answer": "2015",
+    "explain": "Passed in January 2015, with full enforcement from January 2016; it raised fines and widened the helmet rule.",
+    "source": "https://www.pbs.org/newshour/world/helmet-use-cambodia",
+    "sourceName": "PBS NewsHour",
+    "source2": "https://www.phnompenhpost.com/national/traffic-law-fines-set",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-023",
+    "topic": "civics",
+    "sub": "Road safety",
+    "type": "mc",
+    "q": "Under the 2015 Road Traffic Law, who must wear a helmet on a motorbike?",
+    "choices": [
+      "Both the driver and the passengers",
+      "Only the driver",
+      "Only passengers under 18",
+      "Only riders on national roads"
+    ],
+    "answer": "Both the driver and the passengers",
+    "explain": "Before 2015 only drivers had to wear helmets; the new law extended the rule to passengers (children over 3).",
+    "source": "https://www.phnompenhpost.com/national/traffic-law-fines-set",
+    "sourceName": "Phnom Penh Post",
+    "source2": "https://www.pbs.org/newshour/world/helmet-use-cambodia",
+    "sourceName2": "PBS NewsHour",
+    "date": null,
+    "level": 1,
+    "note": "Fine amounts have changed since 2015, so they are not asked."
+  },
+  {
+    "id": "civ-024",
+    "topic": "civics",
+    "sub": "Humanitarian",
+    "type": "mc",
+    "q": "In what year was the Cambodian Red Cross founded?",
+    "choices": [
+      "1955",
+      "1945",
+      "1960",
+      "1979"
+    ],
+    "answer": "1955",
+    "explain": "Founded on 18 February 1955; the ICRC recognised it in October 1960.",
+    "source": "https://en.wikipedia.org/wiki/Cambodian_Red_Cross",
+    "sourceName": "Wikipedia",
+    "source2": "https://crwflags.com/fotw/flags/kh_rcs.html",
+    "sourceName2": "Flags of the World",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-025",
+    "topic": "civics",
+    "sub": "Humanitarian",
+    "type": "mc",
+    "q": "Who is the President of the Cambodian Red Cross (as of late 2026)?",
+    "choices": [
+      "Bun Rany",
+      "Pich Chanmony",
+      "Men Sam An",
+      "Khuon Sudary"
+    ],
+    "answer": "Bun Rany",
+    "explain": "Samdech Bun Rany Hun Sen has led the CRC since 1998; Pich Chanmony is its Permanent Vice President.",
+    "source": "https://www.akp.gov.kh/post/detail/387772",
+    "sourceName": "Agence Kampuchea Presse (AKP)",
+    "source2": "https://en.wikipedia.org/wiki/Bun_Rany",
+    "sourceName2": "Wikipedia",
+    "date": "2026-11-23",
+    "level": 1
+  },
+  {
+    "id": "civ-026",
+    "topic": "civics",
+    "sub": "Festivals",
+    "type": "mc",
+    "q": "The Angkor Sankranta Khmer New Year festival is held in which province?",
+    "choices": [
+      "Siem Reap",
+      "Preah Vihear",
+      "Kampot",
+      "Battambang"
+    ],
+    "answer": "Siem Reap",
+    "explain": "Organised by the Union of Youth Federations of Cambodia at the Angkor complex, it began in 2013 and runs over the April New Year days.",
+    "km": "អង្គរសង្ក្រាន្ត",
+    "source": "https://akp.gov.kh/post/detail/330898",
+    "sourceName": "Agence Kampuchea Presse (AKP)",
+    "source2": "https://phnompenhpost.com/national/hun-many-lauds-contributions-successful-angkor-sangkran",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-027",
+    "topic": "civics",
+    "sub": "Environment",
+    "type": "mc",
+    "q": "Prey Lang Wildlife Sanctuary is best known as what?",
+    "choices": [
+      "The largest remaining lowland evergreen forest in mainland Southeast Asia",
+      "Cambodia's largest freshwater lake",
+      "A coastal mangrove reserve in Koh Kong",
+      "A limestone cave system in Kampot"
+    ],
+    "answer": "The largest remaining lowland evergreen forest in mainland Southeast Asia",
+    "explain": "Created by Sub-Decree 74 in May 2016, it spans Kampong Thom, Preah Vihear, Stung Treng and Kratie provinces.",
+    "source": "https://cambodia.conservation.org/projects/prey-lang-wildlife-sanctuary",
+    "sourceName": "Conservation International",
+    "source2": "https://en.wikipedia.org/wiki/Prey_Lang_Wildlife_Sanctuary",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-028",
+    "topic": "civics",
+    "sub": "Environment",
+    "type": "mc",
+    "q": "The Kampi pool, famous for critically endangered Irrawaddy dolphins in the Mekong, is in which province?",
+    "choices": [
+      "Kratie",
+      "Kampong Cham",
+      "Kandal",
+      "Prey Veng"
+    ],
+    "answer": "Kratie",
+    "explain": "Mekong Irrawaddy dolphins live in deep pools in Kratie and Stung Treng; a 2024 count put them at about 104-105.",
+    "source": "https://m.phnompenhpost.com/national/irrawaddy-dolphin-dies-of-old-age-mekong-population-now-104",
+    "sourceName": "Phnom Penh Post",
+    "source2": "https://www.worldwildlife.org/press-releases/numbers-of-critically-endangered-mekong-river-dolphin-stable",
+    "sourceName2": "WWF",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-029",
+    "topic": "civics",
+    "sub": "Health",
+    "type": "mc",
+    "q": "By what year did Cambodia's national plan aim to eliminate all human malaria?",
+    "choices": [
+      "2025",
+      "2020",
+      "2030",
+      "2035"
+    ],
+    "answer": "2025",
+    "explain": "The plan targeted P. falciparum by 2023 and all malaria by 2025; local P. falciparum cases reached zero by end-2023.",
+    "source": "https://www.who.int/cambodia/news/feature-stories/detail/going-the-last-mile-to-eliminate-malaria-in-cambodia",
+    "sourceName": "World Health Organization",
+    "source2": "https://www.who.int/palau/news/feature-stories/item/crossing-the-last-mile--cambodia-s-journey-towards-malaria-elimination",
+    "sourceName2": "World Health Organization (2026 feature)",
+    "date": "2026-04-01",
+    "level": 2,
+    "note": "Freshness: WHO feature published April 2026 (day not shown). As of then WHO reported Cambodia 'on the brink' of certification; it had not yet been certified malaria-free."
+  },
+  {
+    "id": "civ-030",
+    "topic": "civics",
+    "sub": "Health",
+    "type": "mc",
+    "q": "The Kantha Bopha children's hospitals, which treat children free of charge, were founded by which doctor?",
+    "choices": [
+      "Beat Richner (Swiss paediatrician)",
+      "Albert Schweitzer",
+      "Paul Farmer",
+      "Haing S. Ngor"
+    ],
+    "answer": "Beat Richner (Swiss paediatrician)",
+    "explain": "He reopened Kantha Bopha in Phnom Penh in 1992 and built five hospitals (four in Phnom Penh, one in Siem Reap). He died in 2018.",
+    "source": "https://en.wikipedia.org/wiki/Beat_Richner",
+    "sourceName": "Wikipedia",
+    "source2": "https://akp.gov.kh/post/detail/371662",
+    "sourceName2": "AKP (Cambodian Red Cross pledge to Kantha Bopha, 2026)",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-031",
+    "topic": "civics",
+    "sub": "Demographics",
+    "type": "mc",
+    "q": "What was Cambodia's population in the 2019 General Population Census?",
+    "choices": [
+      "About 15.5 million",
+      "About 11.4 million",
+      "About 18.2 million",
+      "About 20.5 million"
+    ],
+    "answer": "About 15.5 million",
+    "explain": "The final count was 15,552,211 (51.3% female). It excludes about 1.23 million Cambodians working abroad.",
+    "source": "https://www.nis.gov.kh/nis/Census2019/Final%20Geneal%20Population%20Census%202019-English.pdf",
+    "sourceName": "National Institute of Statistics (Ministry of Planning)",
+    "source2": "https://cambodianess.com/article/cambodias-population-increases-to-1555-million-up-16-pct-in-last-11-years-final-census-results",
+    "sourceName2": "Cambodianess",
+    "date": "2019-03-03",
+    "level": 1
+  },
+  {
+    "id": "civ-032",
+    "topic": "civics",
+    "sub": "Sport",
+    "type": "short",
+    "q": "Which taekwondo athlete won Cambodia's first-ever Asian Games gold medal, at Incheon 2014?",
+    "answer": "Sorn Seavmey",
+    "accept": [
+      "Sorn Seavmey",
+      "Seavmey",
+      "Sorn Seav Mey"
+    ],
+    "explain": "She won the women's -73 kg final on 3 October 2014, aged 19; she later carried Cambodia's flag at the 2016 Olympics.",
+    "source": "https://en.wikipedia.org/wiki/Sorn_Seavmey",
+    "sourceName": "Wikipedia",
+    "source2": "https://www.phnompenhpost.com/sport/pure-gold-44-year-medal-drought-broken",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-033",
+    "topic": "civics",
+    "sub": "Sport",
+    "type": "short",
+    "q": "Cambodia hosted the SEA Games for the first time in May 2023. Which edition was it (number)?",
+    "answer": "32nd",
+    "accept": [
+      "32",
+      "32nd",
+      "thirty-second",
+      "XXXII"
+    ],
+    "explain": "Held 5-17 May 2023, mainly at the Morodok Techo National Stadium in Phnom Penh.",
+    "source": "https://en.wikipedia.org/wiki/2023_SEA_Games",
+    "sourceName": "Wikipedia",
+    "source2": "https://www.cambodianess.com/article/cambodia-records-best-performance-as-games-set-to-close",
+    "sourceName2": "Cambodianess",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "civ-034",
+    "topic": "civics",
+    "sub": "Sport",
+    "type": "mc",
+    "q": "Where did host Cambodia finish on the medal table at the 2023 SEA Games?",
+    "choices": [
+      "4th, with 81 gold medals",
+      "1st, with 136 gold medals",
+      "8th, with 20 gold medals",
+      "2nd, with 108 gold medals"
+    ],
+    "answer": "4th, with 81 gold medals",
+    "explain": "Its best ever result, behind Vietnam, Thailand and Indonesia; Kun Khmer brought the most golds (14).",
+    "source": "https://en.wikipedia.org/wiki/Cambodia_at_the_2023_SEA_Games",
+    "sourceName": "Wikipedia",
+    "source2": "https://www.cambodianess.com/article/cambodia-records-best-performance-as-games-set-to-close",
+    "sourceName2": "Cambodianess",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "civ-035",
+    "topic": "civics",
+    "sub": "International",
+    "type": "mc",
+    "q": "Magawa, who received the UK's PDSA Gold Medal in 2020 for finding landmines in Cambodia, was what kind of animal?",
+    "choices": [
+      "An African giant pouched rat",
+      "A Belgian Malinois dog",
+      "A dolphin",
+      "An elephant"
+    ],
+    "answer": "An African giant pouched rat",
+    "explain": "Trained by APOPO, he found 39 landmines and 28 unexploded items around Siem Reap; he was the first rat to receive a PDSA medal.",
+    "source": "https://www.pdsa.org.uk/what-we-do/animal-awards-programme/pdsa-gold-medal/magawa",
+    "sourceName": "PDSA",
+    "source2": "https://www.npr.org/2020/09/25/916892377/hero-rat-wins-a-top-animal-award-for-sniffing-out-landmines",
+    "sourceName2": "NPR",
+    "date": null,
+    "level": 2
+  }
+]

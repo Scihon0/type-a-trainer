@@ -1,0 +1,604 @@
+[
+  {
+    "id": "wh-001",
+    "topic": "heritage",
+    "sub": "World Heritage overview",
+    "type": "short",
+    "q": "How many properties does Cambodia have on the UNESCO World Heritage List (as of 2026)?",
+    "answer": "5",
+    "accept": [
+      "5",
+      "five"
+    ],
+    "explain": "Angkor (1992), Preah Vihear (2008), Sambor Prei Kuk (2017), Koh Ker (2023) and the Cambodian Memorial Sites (2025).",
+    "source": "https://whc.unesco.org/en/statesparties/kh",
+    "sourceName": "UNESCO World Heritage Centre",
+    "date": "2025-07-11",
+    "level": 1,
+    "note": "Count as listed on UNESCO's Cambodia page in December 2026; the latest addition was in July 2025."
+  },
+  {
+    "id": "wh-002",
+    "topic": "heritage",
+    "sub": "Angkor",
+    "type": "short",
+    "q": "In what year was Angkor inscribed on the UNESCO World Heritage List?",
+    "answer": "1992",
+    "accept": [
+      "1992"
+    ],
+    "explain": "Angkor was Cambodia's first World Heritage site, inscribed at the 16th session of the Committee.",
+    "source": "https://whc.unesco.org/en/statesparties/kh",
+    "sourceName": "UNESCO World Heritage Centre",
+    "source2": "https://en.wikipedia.org/wiki/Angkor",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "wh-003",
+    "topic": "heritage",
+    "sub": "Angkor",
+    "type": "mc",
+    "q": "In what year was Angkor removed from the List of World Heritage in Danger?",
+    "choices": [
+      "2004",
+      "1998",
+      "2008",
+      "1995"
+    ],
+    "answer": "2004",
+    "explain": "It had been on the danger list since 1992 because of looting, illicit excavation and landmines.",
+    "source": "https://whc.unesco.org/en/news/70",
+    "sourceName": "UNESCO World Heritage Centre",
+    "source2": "https://en.wikipedia.org/wiki/Angkor",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-004",
+    "topic": "heritage",
+    "sub": "Angkor",
+    "type": "mc",
+    "q": "Roughly how large is the Angkor World Heritage site / Archaeological Park?",
+    "choices": [
+      "About 400 km²",
+      "About 40 km²",
+      "About 4,000 km²",
+      "About 4 km²"
+    ],
+    "answer": "About 400 km²",
+    "explain": "The park covers about 40,100 hectares and holds the remains of Khmer capitals from the 9th to 15th centuries.",
+    "source": "https://en.wikipedia.org/wiki/Angkor",
+    "sourceName": "Wikipedia",
+    "source2": "https://whc.unesco.org/en/news/70",
+    "sourceName2": "UNESCO World Heritage Centre",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-005",
+    "topic": "heritage",
+    "sub": "Angkor",
+    "type": "mc",
+    "q": "Which king built Angkor Wat?",
+    "choices": [
+      "Suryavarman II",
+      "Jayavarman VII",
+      "Jayavarman II",
+      "Yasovarman I"
+    ],
+    "answer": "Suryavarman II",
+    "explain": "He built it in the first half of the 12th century (c. 1113–1150) as his state temple.",
+    "km": "អង្គរវត្ត",
+    "source": "https://en.wikipedia.org/wiki/Angkor_Wat",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "wh-006",
+    "topic": "heritage",
+    "sub": "Angkor",
+    "type": "mc",
+    "q": "To which Hindu god was Angkor Wat originally dedicated?",
+    "choices": [
+      "Vishnu",
+      "Shiva",
+      "Brahma",
+      "Indra"
+    ],
+    "answer": "Vishnu",
+    "explain": "Angkor Wat was built as a Vishnu temple and later became a Buddhist site.",
+    "km": "អង្គរវត្ត",
+    "source": "https://en.wikipedia.org/wiki/Angkor_Wat",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Angkor",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "wh-007",
+    "topic": "heritage",
+    "sub": "Angkor",
+    "type": "mc",
+    "q": "Which king built the Bayon, the temple with giant smiling stone faces?",
+    "choices": [
+      "Jayavarman VII",
+      "Suryavarman II",
+      "Jayavarman IV",
+      "Indravarman I"
+    ],
+    "answer": "Jayavarman VII",
+    "explain": "The Bayon was his Buddhist state temple, built in the late 12th or early 13th century.",
+    "source": "https://en.wikipedia.org/wiki/Bayon",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Angkor",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "wh-008",
+    "topic": "heritage",
+    "sub": "Angkor",
+    "type": "mc",
+    "q": "Which body manages and protects the Angkor Archaeological Park?",
+    "choices": [
+      "APSARA National Authority",
+      "Ministry of Tourism",
+      "National Authority for Preah Vihear",
+      "Siem Reap Provincial Hall"
+    ],
+    "answer": "APSARA National Authority",
+    "explain": "APSARA was created in 1995 to protect Angkor and manage the Siem Reap region.",
+    "source": "https://en.wikipedia.org/wiki/APSARA_National_Authority",
+    "sourceName": "Wikipedia",
+    "source2": "https://en.wikipedia.org/wiki/Angkor",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "wh-009",
+    "topic": "heritage",
+    "sub": "Preah Vihear",
+    "type": "short",
+    "q": "In what year was the Temple of Preah Vihear inscribed on the World Heritage List?",
+    "answer": "2008",
+    "accept": [
+      "2008"
+    ],
+    "explain": "It was inscribed in July 2008 at the 32nd session of the World Heritage Committee in Quebec City, Canada.",
+    "km": "ប្រាសាទព្រះវិហារ",
+    "source": "https://mcfa.gov.kh/?p=5851",
+    "sourceName": "Ministry of Culture and Fine Arts (Cambodia)",
+    "source2": "https://whc.unesco.org/en/statesparties/kh",
+    "sourceName2": "UNESCO World Heritage Centre",
+    "date": null,
+    "level": 1,
+    "note": "Cambodia's Ministry of Culture gives 7 July 2008; some sources give 8 July 2008."
+  },
+  {
+    "id": "wh-010",
+    "topic": "heritage",
+    "sub": "Preah Vihear",
+    "type": "mc",
+    "q": "The Temple of Preah Vihear stands on the escarpment of which mountain range?",
+    "choices": [
+      "Dangrek Mountains",
+      "Cardamom Mountains",
+      "Elephant Mountains",
+      "Kulen Mountains"
+    ],
+    "answer": "Dangrek Mountains",
+    "explain": "It sits on a cliff top of the Dangrek range, on the border with Thailand.",
+    "km": "ប្រាសាទព្រះវិហារ",
+    "source": "https://mcfa.gov.kh/?p=5851",
+    "sourceName": "Ministry of Culture and Fine Arts (Cambodia)",
+    "source2": "https://en.wikipedia.org/wiki/Preah_Vihear_Temple",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "wh-011",
+    "topic": "heritage",
+    "sub": "Preah Vihear",
+    "type": "mc",
+    "q": "To which Hindu god is the Temple of Preah Vihear dedicated?",
+    "choices": [
+      "Shiva",
+      "Vishnu",
+      "Brahma",
+      "Ganesha"
+    ],
+    "answer": "Shiva",
+    "explain": "It honours Shiva, notably in his form as a mountain god.",
+    "km": "ប្រាសាទព្រះវិហារ",
+    "source": "https://en.wikipedia.org/wiki/Preah_Vihear_Temple",
+    "sourceName": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-012",
+    "topic": "heritage",
+    "sub": "Preah Vihear",
+    "type": "mc",
+    "q": "In what year did the International Court of Justice rule that the Temple of Preah Vihear belongs to Cambodia?",
+    "choices": [
+      "1962",
+      "1953",
+      "1970",
+      "2008"
+    ],
+    "answer": "1962",
+    "explain": "The ICJ judgment of 15 June 1962 found the temple is on Cambodian territory.",
+    "source": "https://www.icj-cij.org/case/151",
+    "sourceName": "International Court of Justice",
+    "source2": "https://en.wikipedia.org/wiki/Preah_Vihear_Temple",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "wh-013",
+    "topic": "heritage",
+    "sub": "Preah Vihear",
+    "type": "mc",
+    "q": "In what year did the ICJ issue its judgment interpreting the 1962 ruling, finding Cambodia had sovereignty over the whole promontory of Preah Vihear?",
+    "choices": [
+      "2013",
+      "2008",
+      "2011",
+      "2017"
+    ],
+    "answer": "2013",
+    "explain": "The judgment of 11 November 2013 answered Cambodia's 2011 request for interpretation.",
+    "source": "https://www.icj-cij.org/case/151",
+    "sourceName": "International Court of Justice",
+    "source2": "https://en.wikipedia.org/wiki/Preah_Vihear_Temple",
+    "sourceName2": "Wikipedia",
+    "date": "2013-11-11",
+    "level": 2
+  },
+  {
+    "id": "wh-014",
+    "topic": "heritage",
+    "sub": "Sambor Prei Kuk",
+    "type": "short",
+    "q": "In what year was Sambor Prei Kuk inscribed on the World Heritage List?",
+    "answer": "2017",
+    "accept": [
+      "2017"
+    ],
+    "explain": "It was inscribed on 8 July 2017 at the Committee's 41st session in Kraków, Poland.",
+    "source": "https://mcfa.gov.kh/?p=5855",
+    "sourceName": "Ministry of Culture and Fine Arts (Cambodia)",
+    "source2": "https://whc.unesco.org/en/statesparties/kh",
+    "sourceName2": "UNESCO World Heritage Centre",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "wh-015",
+    "topic": "heritage",
+    "sub": "Sambor Prei Kuk",
+    "type": "mc",
+    "q": "Sambor Prei Kuk is the archaeological site of which ancient capital?",
+    "choices": [
+      "Ishanapura",
+      "Lingapura",
+      "Yasodharapura",
+      "Hariharalaya"
+    ],
+    "answer": "Ishanapura",
+    "explain": "Ishanapura was the capital of King Isanavarman I of the Chenla kingdom in the 7th century.",
+    "km": "ឦសានបុរៈ",
+    "source": "https://mcfa.gov.kh/?p=5855",
+    "sourceName": "Ministry of Culture and Fine Arts (Cambodia)",
+    "source2": "https://en.wikipedia.org/wiki/Sambor_Prei_Kuk",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-016",
+    "topic": "heritage",
+    "sub": "Sambor Prei Kuk",
+    "type": "mc",
+    "q": "In which province is Sambor Prei Kuk?",
+    "choices": [
+      "Kampong Thom",
+      "Preah Vihear",
+      "Siem Reap",
+      "Kampong Cham"
+    ],
+    "answer": "Kampong Thom",
+    "explain": "It lies about 30 km north-east of Kampong Thom town.",
+    "source": "https://mcfa.gov.kh/?p=5855",
+    "sourceName": "Ministry of Culture and Fine Arts (Cambodia)",
+    "source2": "https://en.wikipedia.org/wiki/Sambor_Prei_Kuk",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "wh-017",
+    "topic": "heritage",
+    "sub": "Sambor Prei Kuk",
+    "type": "mc",
+    "q": "Sambor Prei Kuk dates from which pre-Angkorian kingdom?",
+    "choices": [
+      "Chenla",
+      "Funan",
+      "Champa",
+      "Ayutthaya"
+    ],
+    "answer": "Chenla",
+    "explain": "It was a major 7th-century capital of Chenla, before the Angkor era.",
+    "source": "https://mcfa.gov.kh/?p=5855",
+    "sourceName": "Ministry of Culture and Fine Arts (Cambodia)",
+    "source2": "https://en.wikipedia.org/wiki/Sambor_Prei_Kuk",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-018",
+    "topic": "heritage",
+    "sub": "Koh Ker",
+    "type": "mc",
+    "q": "In what year was Koh Ker inscribed on the World Heritage List?",
+    "choices": [
+      "2023",
+      "2017",
+      "2021",
+      "2019"
+    ],
+    "answer": "2023",
+    "explain": "It was inscribed on 17 September 2023 at the 45th session in Riyadh, Saudi Arabia.",
+    "source": "https://mcfa.gov.kh/?p=5861",
+    "sourceName": "Ministry of Culture and Fine Arts (Cambodia)",
+    "source2": "https://whc.unesco.org/en/statesparties/kh",
+    "sourceName2": "UNESCO World Heritage Centre",
+    "date": "2023-09-17",
+    "level": 1
+  },
+  {
+    "id": "wh-019",
+    "topic": "heritage",
+    "sub": "Koh Ker",
+    "type": "mc",
+    "q": "Which king made Koh Ker the capital of the Khmer Empire in the 10th century?",
+    "choices": [
+      "Jayavarman IV",
+      "Jayavarman VII",
+      "Suryavarman I",
+      "Isanavarman I"
+    ],
+    "answer": "Jayavarman IV",
+    "explain": "Jayavarman IV ruled from Koh Ker from 928 AD.",
+    "source": "https://mcfa.gov.kh/?p=5861",
+    "sourceName": "Ministry of Culture and Fine Arts (Cambodia)",
+    "source2": "https://en.wikipedia.org/wiki/Koh_Ker",
+    "sourceName2": "Wikipedia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-020",
+    "topic": "heritage",
+    "sub": "Koh Ker",
+    "type": "mc",
+    "q": "Koh Ker is the archaeological site of ancient Chok Gargyar, also known by which Sanskrit name?",
+    "choices": [
+      "Lingapura",
+      "Ishanapura",
+      "Yasodharapura",
+      "Mahendraparvata"
+    ],
+    "answer": "Lingapura",
+    "explain": "UNESCO's name is 'Koh Ker: Archaeological Site of Ancient Lingapura or Chok Gargyar'.",
+    "source": "https://whc.unesco.org/en/statesparties/kh",
+    "sourceName": "UNESCO World Heritage Centre",
+    "source2": "https://mcfa.gov.kh/?p=5861",
+    "sourceName2": "Ministry of Culture and Fine Arts (Cambodia)",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "wh-021",
+    "topic": "heritage",
+    "sub": "Cambodian Memorial Sites",
+    "type": "short",
+    "q": "In what year were the Cambodian Memorial Sites (Tuol Sleng, Choeung Ek and M-13) inscribed on the World Heritage List?",
+    "answer": "2025",
+    "accept": [
+      "2025"
+    ],
+    "explain": "They were inscribed on 11 July 2025 at the 47th session in Paris – Cambodia's first World Heritage property from modern history.",
+    "source": "https://whc.unesco.org/en/statesparties/kh",
+    "sourceName": "UNESCO World Heritage Centre",
+    "source2": "https://mcfa.gov.kh/?p=6485",
+    "sourceName2": "Ministry of Culture and Fine Arts (Cambodia)",
+    "date": "2025-07-11",
+    "level": 1
+  },
+  {
+    "id": "wh-022",
+    "topic": "heritage",
+    "sub": "Cambodian Memorial Sites",
+    "type": "mc",
+    "q": "The former S-21 prison, part of the Cambodian Memorial Sites, is now known as what?",
+    "choices": [
+      "Tuol Sleng Genocide Museum",
+      "Choeung Ek Genocidal Center",
+      "National Museum of Cambodia",
+      "Wat Phnom"
+    ],
+    "answer": "Tuol Sleng Genocide Museum",
+    "explain": "S-21 was a former secondary school in Phnom Penh; Choeung Ek, where prisoners were executed, is about 17 km south of the city centre.",
+    "source": "https://en.wikipedia.org/wiki/Cambodian_Memorial_Sites",
+    "sourceName": "Wikipedia",
+    "source2": "https://mcfa.gov.kh/?p=6485",
+    "sourceName2": "Ministry of Culture and Fine Arts (Cambodia)",
+    "date": "2025-07-11",
+    "level": 1
+  },
+  {
+    "id": "wh-023",
+    "topic": "heritage",
+    "sub": "Intangible heritage",
+    "type": "mc",
+    "q": "The Royal Ballet of Cambodia was first proclaimed by UNESCO in which year, before being inscribed on the Representative List in 2008?",
+    "choices": [
+      "2003",
+      "1997",
+      "2008",
+      "2010"
+    ],
+    "answer": "2003",
+    "explain": "Also known as Khmer Classical Dance, it was performed at royal ceremonies and nearly destroyed under the Khmer Rouge.",
+    "source": "https://ich.unesco.org/en/RL/royal-ballet-of-cambodia-00060",
+    "sourceName": "UNESCO Intangible Cultural Heritage",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-024",
+    "topic": "heritage",
+    "sub": "Intangible heritage",
+    "type": "mc",
+    "q": "Sbek Thom, inscribed on UNESCO's Representative List in 2008 (first proclaimed 2005), is what kind of art?",
+    "choices": [
+      "Shadow theatre with large leather puppets",
+      "Masked dance-drama",
+      "Lute-accompanied singing",
+      "Traditional martial art"
+    ],
+    "answer": "Shadow theatre with large leather puppets",
+    "explain": "Its non-articulated puppets, about two metres tall, are cut from a single piece of leather and accompanied by an orchestra and narrators.",
+    "source": "https://ich.unesco.org/en/RL/sbek-thom-khmer-shadow-theatre-00108",
+    "sourceName": "UNESCO Intangible Cultural Heritage",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "wh-025",
+    "topic": "heritage",
+    "sub": "Intangible heritage",
+    "type": "mc",
+    "q": "In what year was Chapei Dang Veng inscribed on UNESCO's List of Intangible Cultural Heritage in Need of Urgent Safeguarding?",
+    "choices": [
+      "2016",
+      "2008",
+      "2018",
+      "2022"
+    ],
+    "answer": "2016",
+    "explain": "The chapei is a type of lute, played to accompany singing at cultural festivals.",
+    "source": "https://ich.unesco.org/en/USL/chapei-dang-veng-01165",
+    "sourceName": "UNESCO Intangible Cultural Heritage",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-026",
+    "topic": "heritage",
+    "sub": "Intangible heritage",
+    "type": "mc",
+    "q": "Lkhon Khol Wat Svay Andet, on UNESCO's Urgent Safeguarding List since 2018, is what kind of performance?",
+    "choices": [
+      "Masked dance-drama performed by men",
+      "Shadow puppet theatre",
+      "Court dance performed by women",
+      "Boat racing festival"
+    ],
+    "answer": "Masked dance-drama performed by men",
+    "explain": "It is performed by one community around Wat Svay Andet, a monastery on the Mekong about 10 km east of Phnom Penh, to honour guardian spirits (Neak Ta).",
+    "source": "https://ich.unesco.org/en/USL/lkhon-khol-wat-svay-andet-01374",
+    "sourceName": "UNESCO Intangible Cultural Heritage",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-027",
+    "topic": "heritage",
+    "sub": "Intangible heritage",
+    "type": "mc",
+    "q": "Cambodia shares the element 'Tugging rituals and games' (inscribed 2015) with which countries?",
+    "choices": [
+      "The Philippines, Republic of Korea and Viet Nam",
+      "Thailand, Laos and Myanmar",
+      "China, Japan and Mongolia",
+      "Indonesia, Malaysia and Singapore"
+    ],
+    "answer": "The Philippines, Republic of Korea and Viet Nam",
+    "explain": "These rope-pulling rituals in rice-farming communities pray for good harvests and stress cooperation over winning.",
+    "source": "https://ich.unesco.org/en/RL/tugging-rituals-and-games-01080",
+    "sourceName": "UNESCO Intangible Cultural Heritage",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-028",
+    "topic": "heritage",
+    "sub": "Intangible heritage",
+    "type": "short",
+    "q": "In what year was Kun Lbokator, Cambodia's traditional martial art, inscribed on UNESCO's Representative List?",
+    "answer": "2022",
+    "accept": [
+      "2022"
+    ],
+    "explain": "Inscribed at the 17th session of the Committee; it combines self-defence with a philosophy of non-violence.",
+    "source": "https://ich.unesco.org/en/RL/kun-lbokator-traditional-martial-arts-in-cambodia-01868",
+    "sourceName": "UNESCO Intangible Cultural Heritage",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "wh-029",
+    "topic": "heritage",
+    "sub": "Intangible heritage",
+    "type": "mc",
+    "q": "Which Cambodian element was inscribed on UNESCO's Representative List of Intangible Cultural Heritage in 2024?",
+    "choices": [
+      "Krama, the traditional woven textile",
+      "Traditional Khmer wedding",
+      "Kun Lbokator",
+      "Khmer New Year (Sangkran)"
+    ],
+    "answer": "Krama, the traditional woven textile",
+    "explain": "The krama is a checked cotton or silk cloth used as a scarf, belt, blanket, hammock and more.",
+    "source": "https://ich.unesco.org/en/RL/cultural-practices-and-expressions-linked-to-krama-a-traditional-woven-textile-in-cambodia-02115",
+    "sourceName": "UNESCO Intangible Cultural Heritage",
+    "source2": "https://www.thestar.com.my/aseanplus/aseanplus-news/2024/12/05/cambodia039s-traditional-woven-textile-krama-joins-unesco039s-intangible-cultural-heritage-list",
+    "sourceName2": "The Star (Asia News Network)",
+    "date": "2024-12-05",
+    "level": 1
+  },
+  {
+    "id": "wh-030",
+    "topic": "heritage",
+    "sub": "Intangible heritage",
+    "type": "mc",
+    "q": "Which Cambodian tradition was inscribed on UNESCO's Representative List of Intangible Cultural Heritage at the 21st Committee session, in late 2026?",
+    "choices": [
+      "Traditional Khmer wedding",
+      "Khmer New Year (Sangkran)",
+      "Bon Om Touk water festival",
+      "Pinpeat orchestra music"
+    ],
+    "answer": "Traditional Khmer wedding",
+    "explain": "UNESCO's page lists it as 'Inscribed in 2026 (21.COM)'. It is Cambodia's eighth element on UNESCO's intangible heritage lists.",
+    "source": "https://ich.unesco.org/en/RL/traditional-khmer-wedding-02325",
+    "sourceName": "UNESCO Intangible Cultural Heritage",
+    "date": "2026-12",
+    "level": 1,
+    "note": "Brand new (Dec 2026). UNESCO's page doesn't give the exact day or host city."
+  }
+]

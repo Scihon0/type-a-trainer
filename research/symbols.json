@@ -1,0 +1,1013 @@
+[
+  {
+    "id": "sym-001",
+    "topic": "symbols",
+    "sub": "Flag",
+    "type": "mc",
+    "q": "Which temple appears in the centre of the Cambodian national flag?",
+    "choices": [
+      "Bayon",
+      "Angkor Wat",
+      "Preah Vihear",
+      "Banteay Srei"
+    ],
+    "answer": "Angkor Wat",
+    "explain": "A white Angkor Wat, outlined in black, sits on the red middle band. It stands for integrity, justice and heritage.",
+    "km": "ទង់ជាតិកម្ពុជា",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cambodia",
+    "sourceName": "Wikipedia: Flag of Cambodia",
+    "source2": "https://flagmakers.co.uk/flag-history/cambodia/",
+    "sourceName2": "Flagmakers",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-002",
+    "topic": "symbols",
+    "sub": "Flag",
+    "type": "mc",
+    "q": "What colour is the wide middle band of the Cambodian flag?",
+    "choices": [
+      "Blue",
+      "Red",
+      "White",
+      "Yellow"
+    ],
+    "answer": "Red",
+    "explain": "The flag has three horizontal bands: blue, a double-width red band, then blue.",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cambodia",
+    "sourceName": "Wikipedia: Flag of Cambodia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-003",
+    "topic": "symbols",
+    "sub": "Flag",
+    "type": "mc",
+    "q": "In what colour is Angkor Wat drawn on the national flag?",
+    "choices": [
+      "Gold",
+      "Black",
+      "White",
+      "Blue"
+    ],
+    "answer": "White",
+    "explain": "The temple is white with black outlines, centred on the red band.",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cambodia",
+    "sourceName": "Wikipedia: Flag of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-004",
+    "topic": "symbols",
+    "sub": "Flag",
+    "type": "mc",
+    "q": "On the Cambodian flag, which colour is traditionally associated with the King?",
+    "choices": [
+      "Blue",
+      "Red",
+      "White",
+      "Green"
+    ],
+    "answer": "Blue",
+    "explain": "Red is linked to the nation and bravery; blue to the King (and liberty, cooperation). Together with Angkor Wat (religion) they echo the motto Nation, Religion, King.",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cambodia",
+    "sourceName": "Wikipedia: Flag of Cambodia",
+    "date": null,
+    "level": 2,
+    "note": "Colour meanings are not fixed by law and vary between sources; some give blue = liberty/cooperation, red = bravery."
+  },
+  {
+    "id": "sym-005",
+    "topic": "symbols",
+    "sub": "Flag",
+    "type": "short",
+    "q": "In what year was the current Cambodian flag (first used in 1948) readopted after the restoration of the monarchy?",
+    "answer": "1993",
+    "accept": [
+      "1993"
+    ],
+    "explain": "The 1948 flag was dropped in 1970 under the Khmer Republic and came back in 1993 when the monarchy was restored.",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cambodia",
+    "sourceName": "Wikipedia: Flag of Cambodia",
+    "source2": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName2": "Wikipedia: National symbols of Cambodia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-006",
+    "topic": "symbols",
+    "sub": "Flag",
+    "type": "mc",
+    "q": "In what year was the current design of the Cambodian flag first adopted?",
+    "choices": [
+      "1941",
+      "1948",
+      "1953",
+      "1970"
+    ],
+    "answer": "1948",
+    "explain": "First used on 20 October 1948, while Cambodia was still a French protectorate; readopted in 1993.",
+    "source": "https://en.wikipedia.org/wiki/Flag_of_Cambodia",
+    "sourceName": "Wikipedia: Flag of Cambodia",
+    "source2": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName2": "Wikipedia: National symbols of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-007",
+    "topic": "symbols",
+    "sub": "Anthem",
+    "type": "short",
+    "q": "What is the name of Cambodia's national anthem?",
+    "answer": "Nokor Reach",
+    "accept": [
+      "Nokor Reach",
+      "Nokoreach",
+      "Bat Nokor Reach",
+      "នគររាជ"
+    ],
+    "explain": "Nokor Reach (នគររាជ) means roughly 'Majestic Kingdom'. It was first adopted in 1941 and readopted in 1993.",
+    "km": "នគររាជ",
+    "source": "https://en.wikipedia.org/wiki/Nokor_Reach",
+    "sourceName": "Wikipedia: Nokor Reach",
+    "source2": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName2": "Wikipedia: National symbols of Cambodia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-008",
+    "topic": "symbols",
+    "sub": "Anthem",
+    "type": "mc",
+    "q": "Who wrote the lyrics of the national anthem Nokor Reach?",
+    "choices": [
+      "Chuon Nath",
+      "Sinn Sisamouth",
+      "Vann Molyvann",
+      "Son Ngoc Thanh"
+    ],
+    "answer": "Chuon Nath",
+    "explain": "Chuon Nath, later Supreme Patriarch of the Mohanikay order, wrote the words to reflect 'Nation, Religion, King'.",
+    "source": "https://en.wikipedia.org/wiki/Nokor_Reach",
+    "sourceName": "Wikipedia: Nokor Reach",
+    "source2": "https://en.wikipedia.org/wiki/Chuon_Nath",
+    "sourceName2": "Wikipedia: Chuon Nath",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-009",
+    "topic": "symbols",
+    "sub": "Anthem",
+    "type": "mc",
+    "q": "The melody of Nokor Reach is based on what?",
+    "choices": [
+      "A French military march",
+      "A Cambodian folk tune",
+      "The Thai royal anthem",
+      "A Chinese opera tune"
+    ],
+    "answer": "A Cambodian folk tune",
+    "explain": "The anthem grew out of Khmer folk melody; the music was arranged at the Royal Palace in the late 1930s.",
+    "source": "https://en.wikipedia.org/wiki/Nokor_Reach",
+    "sourceName": "Wikipedia: Nokor Reach",
+    "date": null,
+    "level": 2,
+    "note": "Credits for the arrangement differ between sources (Prince Norodom Suramarit with palace musicians, or Chuon Nath himself)."
+  },
+  {
+    "id": "sym-010",
+    "topic": "symbols",
+    "sub": "Anthem",
+    "type": "mc",
+    "q": "In what year was Nokor Reach first adopted as the anthem?",
+    "choices": [
+      "1941",
+      "1953",
+      "1970",
+      "1993"
+    ],
+    "answer": "1941",
+    "explain": "First adopted in 1941, reconfirmed in 1947, dropped in 1970 and 1976, and readopted on 21 September 1993.",
+    "source": "https://en.wikipedia.org/wiki/Nokor_Reach",
+    "sourceName": "Wikipedia: Nokor Reach",
+    "source2": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName2": "Wikipedia: National symbols of Cambodia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "sym-011",
+    "topic": "symbols",
+    "sub": "Motto",
+    "type": "mc",
+    "q": "What is the national motto of Cambodia?",
+    "choices": [
+      "Unity, Peace, Prosperity",
+      "Nation, Religion, King",
+      "Freedom, Justice, Progress",
+      "Faith, Land, People"
+    ],
+    "answer": "Nation, Religion, King",
+    "explain": "The motto is set out in Article 4 of the Constitution.",
+    "km": "ជាតិ សាសនា ព្រះមហាក្សត្រ",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "source2": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName2": "Wikipedia: National symbols of Cambodia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-012",
+    "topic": "symbols",
+    "sub": "National symbols",
+    "type": "mc",
+    "q": "In what year did a royal decree designate Cambodia's national animal, bird, tree and flower?",
+    "choices": [
+      "1993",
+      "1999",
+      "2005",
+      "2012"
+    ],
+    "answer": "2005",
+    "explain": "Royal Decree NS/RKT/0305/149 of 21 March 2005 designated seven animals and plants as national symbols.",
+    "source": "https://m.phnompenhpost.com/lift/saving-seven-symbols",
+    "sourceName": "Phnom Penh Post",
+    "source2": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName2": "Wikipedia: National symbols of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-013",
+    "topic": "symbols",
+    "sub": "National symbols",
+    "type": "short",
+    "q": "How many animals and plants were designated as national symbols by the 2005 royal decree?",
+    "answer": "7",
+    "accept": [
+      "7",
+      "seven"
+    ],
+    "explain": "Kouprey, giant ibis, royal turtle, giant barb, sugar palm, rumduol and chicken egg banana.",
+    "source": "https://m.phnompenhpost.com/lift/saving-seven-symbols",
+    "sourceName": "Phnom Penh Post",
+    "source2": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName2": "Wikipedia: National symbols of Cambodia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "sym-014",
+    "topic": "symbols",
+    "sub": "National symbols",
+    "type": "short",
+    "q": "What is the name of Cambodia's national flower?",
+    "answer": "Rumduol",
+    "accept": [
+      "Rumduol",
+      "Romduol",
+      "Rumdul",
+      "Romdoul",
+      "Rumdoul",
+      "រំដួល"
+    ],
+    "explain": "The rumduol is a small, fragrant pale-yellow flower; it was designated in 2005.",
+    "km": "រំដួល",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName": "Wikipedia: National symbols of Cambodia",
+    "source2": "https://m.phnompenhpost.com/lift/saving-seven-symbols",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-015",
+    "topic": "symbols",
+    "sub": "National symbols",
+    "type": "mc",
+    "q": "Which tree is Cambodia's national tree?",
+    "choices": [
+      "Coconut palm",
+      "Sugar palm",
+      "Banyan tree",
+      "Teak"
+    ],
+    "answer": "Sugar palm",
+    "explain": "The sugar (toddy) palm, Borassus flabellifer, is a familiar sight in the rice fields and gives palm sugar.",
+    "km": "ត្នោត",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName": "Wikipedia: National symbols of Cambodia",
+    "source2": "https://m.phnompenhpost.com/lift/saving-seven-symbols",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-016",
+    "topic": "symbols",
+    "sub": "National symbols",
+    "type": "short",
+    "q": "What wild ox is Cambodia's national animal (mammal)?",
+    "answer": "Kouprey",
+    "accept": [
+      "Kouprey",
+      "Koupray",
+      "Kouprey ox",
+      "គោព្រៃ"
+    ],
+    "explain": "The kouprey (Bos sauveli) is critically endangered and possibly extinct; its name means 'forest ox'.",
+    "km": "គោព្រៃ",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName": "Wikipedia: National symbols of Cambodia",
+    "source2": "https://m.phnompenhpost.com/lift/saving-seven-symbols",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-017",
+    "topic": "symbols",
+    "sub": "National symbols",
+    "type": "mc",
+    "q": "Which bird is Cambodia's national bird?",
+    "choices": [
+      "Sarus crane",
+      "Giant ibis",
+      "Green peafowl",
+      "Bengal florican"
+    ],
+    "answer": "Giant ibis",
+    "explain": "The giant ibis is critically endangered and is confined mostly to northern Cambodia.",
+    "km": "ត្រយ៉ង",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName": "Wikipedia: National symbols of Cambodia",
+    "source2": "https://m.phnompenhpost.com/lift/saving-seven-symbols",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-018",
+    "topic": "symbols",
+    "sub": "National symbols",
+    "type": "mc",
+    "q": "Which fish was designated Cambodia's national fish in 2005?",
+    "choices": [
+      "Mekong giant catfish",
+      "Giant barb",
+      "Snakehead",
+      "Irrawaddy dolphin"
+    ],
+    "answer": "Giant barb",
+    "explain": "The giant (Mekong) barb is one of the world's largest carps.",
+    "km": "ត្រីគល់រាំង",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName": "Wikipedia: National symbols of Cambodia",
+    "source2": "https://m.phnompenhpost.com/lift/saving-seven-symbols",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-019",
+    "topic": "symbols",
+    "sub": "National symbols",
+    "type": "mc",
+    "q": "Which reptile is Cambodia's national reptile?",
+    "choices": [
+      "Siamese crocodile",
+      "Royal turtle",
+      "King cobra",
+      "Water monitor"
+    ],
+    "answer": "Royal turtle",
+    "explain": "The royal turtle (southern river terrapin) gets its name because historically only the royal family could eat its eggs.",
+    "km": "អណ្ដើកហ្លួង",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName": "Wikipedia: National symbols of Cambodia",
+    "source2": "https://m.phnompenhpost.com/lift/saving-seven-symbols",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "sym-020",
+    "topic": "symbols",
+    "sub": "National symbols",
+    "type": "mc",
+    "q": "Which fruit is Cambodia's national fruit under the 2005 decree?",
+    "choices": [
+      "Mango",
+      "Durian",
+      "Chicken egg banana",
+      "Jackfruit"
+    ],
+    "answer": "Chicken egg banana",
+    "explain": "The decree names the 'chicken egg banana' (chek pong moan), a small sweet banana.",
+    "km": "ចេកពងមាន់",
+    "source": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName": "Wikipedia: National symbols of Cambodia",
+    "source2": "https://m.phnompenhpost.com/lift/saving-seven-symbols",
+    "sourceName2": "Phnom Penh Post",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "sym-021",
+    "topic": "symbols",
+    "sub": "Currency",
+    "type": "short",
+    "q": "What is the name of Cambodia's currency?",
+    "answer": "Riel",
+    "accept": [
+      "Riel",
+      "Cambodian riel",
+      "KHR",
+      "រៀល"
+    ],
+    "explain": "The riel (symbol ៛, ISO code KHR) is issued by the National Bank of Cambodia.",
+    "km": "រៀល",
+    "source": "https://en.wikipedia.org/wiki/Cambodian_riel",
+    "sourceName": "Wikipedia: Cambodian riel",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-022",
+    "topic": "symbols",
+    "sub": "Currency",
+    "type": "mc",
+    "q": "In what year was the riel reintroduced after the Khmer Rouge had abolished money?",
+    "choices": [
+      "1979",
+      "1980",
+      "1985",
+      "1993"
+    ],
+    "answer": "1980",
+    "explain": "The Khmer Rouge tried to create a money-less society after 1975; the riel returned on 20 March 1980.",
+    "source": "https://en.wikipedia.org/wiki/Cambodian_riel",
+    "sourceName": "Wikipedia: Cambodian riel",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "sym-023",
+    "topic": "symbols",
+    "sub": "Religion",
+    "type": "mc",
+    "q": "According to the Constitution, what is the religion of the State?",
+    "choices": [
+      "Hinduism",
+      "Buddhism",
+      "Islam",
+      "No state religion"
+    ],
+    "answer": "Buddhism",
+    "explain": "Article 43 says Buddhism is the state religion while guaranteeing freedom of belief; Cambodian Buddhism is Theravada.",
+    "km": "ព្រះពុទ្ធសាសនា",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "source2": "https://en.wikipedia.org/wiki/National_symbols_of_Cambodia",
+    "sourceName2": "Wikipedia: National symbols of Cambodia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-024",
+    "topic": "symbols",
+    "sub": "Religion",
+    "type": "mc",
+    "q": "Which is the larger of Cambodia's two Buddhist monastic orders?",
+    "choices": [
+      "Mohanikay",
+      "Thammayut",
+      "Mahayana",
+      "Vajrayana"
+    ],
+    "answer": "Mohanikay",
+    "explain": "The Mohanikay (Maha Nikaya) claims most monks; the Thammayut (Dhammayuttika) is a small minority.",
+    "source": "https://en.wikipedia.org/wiki/Buddhism_in_Cambodia",
+    "sourceName": "Wikipedia: Buddhism in Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-025",
+    "topic": "symbols",
+    "sub": "Religion",
+    "type": "mc",
+    "q": "From which country was the Thammayut order brought to Cambodia in the 19th century?",
+    "choices": [
+      "Sri Lanka",
+      "Myanmar",
+      "Thailand (Siam)",
+      "Laos"
+    ],
+    "answer": "Thailand (Siam)",
+    "explain": "Monks of the Thai Dhammayuttika order founded it in Cambodia at the invitation of King Norodom.",
+    "source": "https://en.wikipedia.org/wiki/Buddhism_in_Cambodia",
+    "sourceName": "Wikipedia: Buddhism in Cambodia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "sym-026",
+    "topic": "symbols",
+    "sub": "Public holidays",
+    "type": "mc",
+    "q": "Which date is the public holiday for the birthday of King Norodom Sihamoni?",
+    "choices": [
+      "14 May",
+      "29 October",
+      "18 June",
+      "31 October"
+    ],
+    "answer": "14 May",
+    "explain": "The King was born on 14 May 1953. Since 2020 the birthday holiday is one day.",
+    "source": "https://kh.andersen.com/publications/cambodia-sets-official-2026-public-holiday-schedule/",
+    "sourceName": "Andersen Cambodia (Sub-Decree 167 summary)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-027",
+    "topic": "symbols",
+    "sub": "Public holidays",
+    "type": "mc",
+    "q": "Coronation Day of King Norodom Sihamoni is celebrated on which date?",
+    "choices": [
+      "14 May",
+      "15 October",
+      "29 October",
+      "9 November"
+    ],
+    "answer": "29 October",
+    "explain": "He was crowned on 29 October 2004 at the Royal Palace.",
+    "source": "https://kh.andersen.com/publications/cambodia-sets-official-2026-public-holiday-schedule/",
+    "sourceName": "Andersen Cambodia (Sub-Decree 167 summary)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-028",
+    "topic": "symbols",
+    "sub": "Public holidays",
+    "type": "mc",
+    "q": "On which date is Constitution Day celebrated?",
+    "choices": [
+      "21 September",
+      "24 September",
+      "23 October",
+      "9 November"
+    ],
+    "answer": "24 September",
+    "explain": "The Constitution was adopted on 21 September 1993 and promulgated on 24 September 1993.",
+    "source": "https://kh.andersen.com/publications/cambodia-sets-official-2026-public-holiday-schedule/",
+    "sourceName": "Andersen Cambodia (Sub-Decree 167 summary)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-029",
+    "topic": "symbols",
+    "sub": "Public holidays",
+    "type": "mc",
+    "q": "On which date is Cambodia's Independence Day?",
+    "choices": [
+      "7 January",
+      "17 April",
+      "9 November",
+      "29 December"
+    ],
+    "answer": "9 November",
+    "explain": "Full independence from France came on 9 November 1953.",
+    "source": "https://kh.andersen.com/publications/cambodia-sets-official-2026-public-holiday-schedule/",
+    "sourceName": "Andersen Cambodia (Sub-Decree 167 summary)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-030",
+    "topic": "symbols",
+    "sub": "Public holidays",
+    "type": "mc",
+    "q": "Which day is commemorated as a public holiday on 7 January?",
+    "choices": [
+      "Victory over Genocide Day",
+      "Peace Day",
+      "Paris Peace Agreements Day",
+      "National Day of Remembrance"
+    ],
+    "answer": "Victory over Genocide Day",
+    "explain": "It marks the fall of the Khmer Rouge regime in Phnom Penh on 7 January 1979.",
+    "source": "https://kh.andersen.com/publications/cambodia-sets-official-2026-public-holiday-schedule/",
+    "sourceName": "Andersen Cambodia (Sub-Decree 167 summary)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-031",
+    "topic": "symbols",
+    "sub": "Public holidays",
+    "type": "mc",
+    "q": "Which public holiday falls on 15 October?",
+    "choices": [
+      "Commemoration Day of King Father Norodom Sihanouk",
+      "Coronation Day",
+      "Constitution Day",
+      "Queen Mother's Birthday"
+    ],
+    "answer": "Commemoration Day of King Father Norodom Sihanouk",
+    "explain": "King Father Norodom Sihanouk died on 15 October 2012 in Beijing.",
+    "source": "https://kh.andersen.com/publications/cambodia-sets-official-2026-public-holiday-schedule/",
+    "sourceName": "Andersen Cambodia (Sub-Decree 167 summary)",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-032",
+    "topic": "symbols",
+    "sub": "Public holidays",
+    "type": "mc",
+    "q": "Peace Day, Cambodia's newest public holiday (created by sub-decree in 2024), is on which date?",
+    "choices": [
+      "7 January",
+      "23 October",
+      "9 November",
+      "29 December"
+    ],
+    "answer": "29 December",
+    "explain": "It is the last public holiday of the year.",
+    "source": "https://akp.gov.kh/post/detail/347356",
+    "sourceName": "Agence Kampuchea Presse (AKP)",
+    "source2": "https://kh.andersen.com/publications/cambodia-sets-official-2026-public-holiday-schedule/",
+    "sourceName2": "Andersen Cambodia (Sub-Decree 167 summary)",
+    "date": "2025-09-05",
+    "level": 2
+  },
+  {
+    "id": "sym-033",
+    "topic": "symbols",
+    "sub": "Public holidays",
+    "type": "short",
+    "q": "How many days of official public holidays does Cambodia have in 2026?",
+    "answer": "21",
+    "accept": [
+      "21",
+      "twenty-one",
+      "twenty one"
+    ],
+    "explain": "Set by Sub-Decree 167 of 2025; one day fewer than in 2025. New Year, Pchum Ben and the Water Festival get 3 days each.",
+    "source": "https://akp.gov.kh/post/detail/347356",
+    "sourceName": "Agence Kampuchea Presse (AKP)",
+    "source2": "https://kh.andersen.com/publications/cambodia-sets-official-2026-public-holiday-schedule/",
+    "sourceName2": "Andersen Cambodia (Sub-Decree 167 summary)",
+    "date": "2025-09-05",
+    "level": 3,
+    "note": "Andersen's summary says '22 paid days' but its own list adds up to 21. The government has said 2027 will have 22."
+  },
+  {
+    "id": "sym-034",
+    "topic": "symbols",
+    "sub": "Public holidays",
+    "type": "mc",
+    "q": "On which dates was Khmer New Year officially held in 2026?",
+    "choices": [
+      "13–15 April",
+      "14–16 April",
+      "1–3 May",
+      "10–12 October"
+    ],
+    "answer": "14–16 April",
+    "explain": "Khmer New Year normally starts on 13 or 14 April and is a three-day public holiday.",
+    "source": "https://kh.andersen.com/publications/cambodia-sets-official-2026-public-holiday-schedule/",
+    "sourceName": "Andersen Cambodia (Sub-Decree 167 summary)",
+    "source2": "https://en.wikipedia.org/wiki/Cambodian_New_Year",
+    "sourceName2": "Wikipedia: Cambodian New Year",
+    "date": "2025-09-18",
+    "level": 2
+  },
+  {
+    "id": "sym-035",
+    "topic": "symbols",
+    "sub": "Public holidays",
+    "type": "mc",
+    "q": "Whose birthday is a public holiday on 18 June?",
+    "choices": [
+      "Queen Mother Norodom Monineath Sihanouk",
+      "King Norodom Sihamoni",
+      "King Father Norodom Sihanouk",
+      "King Ang Duong"
+    ],
+    "answer": "Queen Mother Norodom Monineath Sihanouk",
+    "explain": "She was born on 18 June 1936 and celebrated her 90th birthday in 2026.",
+    "source": "https://kh.andersen.com/publications/cambodia-sets-official-2026-public-holiday-schedule/",
+    "sourceName": "Andersen Cambodia (Sub-Decree 167 summary)",
+    "source2": "https://library.dccam.org/poster/the-royal-kingdom-of-cambodia-marks-the-90th-birthday-of-her-majesty-norodom-monineath-sihanouk-june-18-2026/",
+    "sourceName2": "DC-Cam Library",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-036",
+    "topic": "symbols",
+    "sub": "Festivals",
+    "type": "mc",
+    "q": "The Water Festival (Bon Om Touk) marks the reversal of the flow of which river?",
+    "choices": [
+      "Mekong",
+      "Bassac",
+      "Tonle Sap",
+      "Sangkae"
+    ],
+    "answer": "Tonle Sap",
+    "explain": "When the rainy season ends the Tonle Sap river flows back south; boat races are held in front of the Royal Palace.",
+    "km": "បុណ្យអុំទូក",
+    "source": "https://en.wikipedia.org/wiki/Bon_Om_Touk",
+    "sourceName": "Wikipedia: Bon Om Touk",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-037",
+    "topic": "symbols",
+    "sub": "Festivals",
+    "type": "mc",
+    "q": "How many days does the Pchum Ben religious festival last in total?",
+    "choices": [
+      "3 days",
+      "7 days",
+      "15 days",
+      "30 days"
+    ],
+    "answer": "15 days",
+    "explain": "Families honour ancestors of up to seven generations; the last 3 days are public holidays.",
+    "source": "https://en.wikipedia.org/wiki/Pchum_Ben",
+    "sourceName": "Wikipedia: Pchum Ben",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-038",
+    "topic": "symbols",
+    "sub": "Festivals",
+    "type": "mc",
+    "q": "In the Royal Ploughing Ceremony, what do the royal oxen's choices of food predict?",
+    "choices": [
+      "The coming harvest",
+      "The date of Khmer New Year",
+      "The next King",
+      "The winner of the boat races"
+    ],
+    "answer": "The coming harvest",
+    "explain": "After ploughing, the oxen are offered rice, corn, beans, sesame, grass, water and rice wine; Brahmins read their choices.",
+    "km": "ព្រះរាជពិធីច្រត់ព្រះនង្គ័ល",
+    "source": "https://en.wikipedia.org/wiki/Royal_Ploughing_Ceremony",
+    "sourceName": "Wikipedia: Royal Ploughing Ceremony",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-039",
+    "topic": "symbols",
+    "sub": "Khmer New Year",
+    "type": "short",
+    "q": "What is the name of the first day of Khmer New Year?",
+    "answer": "Moha Sangkran",
+    "accept": [
+      "Moha Sangkran",
+      "Maha Sangkran",
+      "Moha Songkran",
+      "Maha Songkran",
+      "Moha Sangkrant",
+      "Sangkran"
+    ],
+    "explain": "Day 1 Moha Sangkran, day 2 Virak Vanabat, day 3 Virak Loeung Sak.",
+    "source": "https://en.wikipedia.org/wiki/Cambodian_New_Year",
+    "sourceName": "Wikipedia: Cambodian New Year",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-040",
+    "topic": "symbols",
+    "sub": "Khmer New Year",
+    "type": "mc",
+    "q": "On the third day of Khmer New Year (Virak Loeung Sak), what do people traditionally do?",
+    "choices": [
+      "Wash Buddha statues and elders with scented water",
+      "Race dragon boats",
+      "Throw rice balls for ancestors",
+      "Plough the first furrow"
+    ],
+    "answer": "Wash Buddha statues and elders with scented water",
+    "explain": "Bathing Buddha images and pouring water on elders brings blessings for the new year.",
+    "source": "https://en.wikipedia.org/wiki/Cambodian_New_Year",
+    "sourceName": "Wikipedia: Cambodian New Year",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-041",
+    "topic": "symbols",
+    "sub": "UNESCO intangible heritage",
+    "type": "short",
+    "q": "Which traditional checked Cambodian scarf was added to UNESCO's intangible heritage list in December 2024?",
+    "answer": "Krama",
+    "accept": [
+      "Krama",
+      "Kroma",
+      "Khmer krama",
+      "ក្រមា"
+    ],
+    "explain": "Inscribed on 4 December 2024 at the committee session in Paraguay.",
+    "source": "https://ich.unesco.org/en/RL/02115",
+    "sourceName": "UNESCO ICH: Krama",
+    "source2": "https://www.thestar.com.my/aseanplus/aseanplus-news/2024/12/05/cambodia039s-traditional-woven-textile-krama-joins-unesco039s-intangible-cultural-heritage-list",
+    "sourceName2": "The Star",
+    "date": "2024-12-04",
+    "level": 2
+  },
+  {
+    "id": "sym-042",
+    "topic": "symbols",
+    "sub": "UNESCO intangible heritage",
+    "type": "mc",
+    "q": "In what year was Kun Lbokator, the Khmer martial art, inscribed by UNESCO?",
+    "choices": [
+      "2008",
+      "2016",
+      "2018",
+      "2022"
+    ],
+    "answer": "2022",
+    "explain": "An earlier 2014 bid had been rejected. Lbokator mixes self-defence with ritual, music and respect for nature.",
+    "source": "https://ich.unesco.org/en/RL/kun-lbokator-traditional-martial-arts-in-cambodia-01868",
+    "sourceName": "UNESCO ICH: Kun Lbokator",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-043",
+    "topic": "symbols",
+    "sub": "UNESCO intangible heritage",
+    "type": "mc",
+    "q": "Chapei Dang Veng, on UNESCO's urgent-safeguarding list since 2016, is sung to which instrument?",
+    "choices": [
+      "A long-necked lute (chapei)",
+      "A bamboo flute",
+      "A gong circle",
+      "A xylophone (roneat)"
+    ],
+    "answer": "A long-necked lute (chapei)",
+    "explain": "Chapei singers improvise witty, moral or satirical songs drawn from poems, folk tales and Buddhist stories.",
+    "source": "https://ich.unesco.org/en/USL/chapei-dang-veng-01165",
+    "sourceName": "UNESCO ICH: Chapei Dang Veng",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-044",
+    "topic": "symbols",
+    "sub": "UNESCO intangible heritage",
+    "type": "mc",
+    "q": "In what year was the Royal Ballet of Cambodia (Khmer classical dance) inscribed on UNESCO's Representative List?",
+    "choices": [
+      "1992",
+      "2008",
+      "2015",
+      "2022"
+    ],
+    "answer": "2008",
+    "explain": "It was first proclaimed in 2003 and inscribed in 2008; Sbek Thom shadow theatre was inscribed the same year.",
+    "source": "https://ich.unesco.org/en/RL/royal-ballet-of-cambodia-00060",
+    "sourceName": "UNESCO ICH: Royal Ballet of Cambodia",
+    "source2": "https://ich.unesco.org/en/state/cambodia-KH",
+    "sourceName2": "UNESCO Intangible Cultural Heritage: Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-045",
+    "topic": "symbols",
+    "sub": "UNESCO intangible heritage",
+    "type": "mc",
+    "q": "What kind of art is Sbek Thom, inscribed by UNESCO in 2008?",
+    "choices": [
+      "Shadow theatre with large leather puppets",
+      "Masked dance drama",
+      "Martial art",
+      "Two-string fiddle music"
+    ],
+    "answer": "Shadow theatre with large leather puppets",
+    "explain": "Sbek Thom uses large cut-leather panels; it is a Khmer shadow theatre.",
+    "source": "https://ich.unesco.org/en/state/cambodia-KH",
+    "sourceName": "UNESCO Intangible Cultural Heritage: Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-046",
+    "topic": "symbols",
+    "sub": "Customs",
+    "type": "mc",
+    "q": "In the Sampeah greeting, what does holding the joined palms higher show?",
+    "choices": [
+      "More respect",
+      "Less respect",
+      "A request for help",
+      "A farewell only"
+    ],
+    "answer": "More respect",
+    "explain": "Palms are pressed together with a slight bow; the higher the hands and lower the bow, the greater the respect.",
+    "km": "សំពះ",
+    "source": "https://en.wikipedia.org/wiki/Sampeah",
+    "sourceName": "Wikipedia: Sampeah",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "sym-047",
+    "topic": "symbols",
+    "sub": "Language and script",
+    "type": "mc",
+    "q": "The Khmer script developed from which Indian script?",
+    "choices": [
+      "Devanagari",
+      "Pallava script",
+      "Arabic script",
+      "Chinese characters"
+    ],
+    "answer": "Pallava script",
+    "explain": "The Pallava script of southern India spread to Southeast Asia in the 5th–6th centuries; the oldest dated Khmer inscription is from the early 7th century.",
+    "source": "https://en.wikipedia.org/wiki/Khmer_script",
+    "sourceName": "Wikipedia: Khmer script",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-048",
+    "topic": "symbols",
+    "sub": "Famous figures",
+    "type": "mc",
+    "q": "Supreme Patriarch Chuon Nath is credited as the founder of what?",
+    "choices": [
+      "The Khmer dictionary",
+      "The Royal Ballet",
+      "The Water Festival boat race",
+      "The Khmer alphabet"
+    ],
+    "answer": "The Khmer dictionary",
+    "explain": "He sat on the 1915 committee and pushed for the modern Khmer dictionary, first printed in 1938; he also coined many Khmer words from Pali and Sanskrit.",
+    "source": "https://en.wikipedia.org/wiki/Chuon_Nath",
+    "sourceName": "Wikipedia: Chuon Nath",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-049",
+    "topic": "symbols",
+    "sub": "Famous figures",
+    "type": "mc",
+    "q": "Which architect, leader of the 'New Khmer Architecture' style, designed Phnom Penh's National Sports Complex (Olympic Stadium), opened in 1964?",
+    "choices": [
+      "Vann Molyvann",
+      "Lu Ban Hap",
+      "Henri Marchal",
+      "Geoffrey Bawa"
+    ],
+    "answer": "Vann Molyvann",
+    "explain": "Vann Molyvann (1926–2017) was State Architect from 1956; his works include the Independence Monument and Chaktomuk Conference Hall.",
+    "source": "https://en.wikipedia.org/wiki/Vann_Molyvann",
+    "sourceName": "Wikipedia: Vann Molyvann",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "sym-050",
+    "topic": "symbols",
+    "sub": "Famous figures",
+    "type": "short",
+    "q": "Which singer-songwriter is known as the 'King of Khmer music'?",
+    "answer": "Sinn Sisamouth",
+    "accept": [
+      "Sinn Sisamouth",
+      "Sin Sisamouth",
+      "Sisamouth"
+    ],
+    "explain": "Born in Stung Treng, he wrote over 1,000 songs in the 1950s–70s and died under the Khmer Rouge.",
+    "source": "https://en.wikipedia.org/wiki/Sinn_Sisamouth",
+    "sourceName": "Wikipedia: Sinn Sisamouth",
+    "date": null,
+    "level": 1
+  }
+]

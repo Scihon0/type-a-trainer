@@ -1,0 +1,323 @@
+{
+ "about": "Past Cambodian general-culture papers (civil service, top-student, MoEYS scholarship rounds) use 3–6 open questions answered in short essays, often in parts: define → causes or kinds → effects → duties or solutions. See research/exam-style.md. These prompts copy that shape. 'Points' are a suggested outline, not an official model answer. 'Facts to use' link to sourced items in the question bank. The real paper may be in Khmer: practise the structure in whichever language you'll write in.",
+ "prompts": [
+  {
+   "id": "wr-01",
+   "title": "The national motto",
+   "minutes": 12,
+   "prompt": "What is Cambodia's national motto? Explain each part and how the three parts are linked.",
+   "parts": [
+    "State the motto and where it is written",
+    "Explain Nation",
+    "Explain Religion",
+    "Explain King",
+    "How the three support each other; your duty as a citizen"
+   ],
+   "points": [
+    "Motto: Nation, Religion, King (ជាតិ សាសនា ព្រះមហាក្សត្រ), set out in Article 4 of the Constitution.",
+    "Nation: the land, people, language and culture; national unity and independence.",
+    "Religion: Buddhism is the state religion (Art. 43), and the Constitution also guarantees freedom of belief; Buddhist values shape Khmer morals and community life.",
+    "King: symbol of national unity and continuity; a constitutional monarch who reigns but does not govern (Art. 7).",
+    "Link: the three pillars together stand for identity, moral foundation and unity. A citizen's duties: respect the law, protect culture and heritage, live by moral values."
+   ],
+   "facts": [
+    "sym-011",
+    "sym-023",
+    "gov-004"
+   ]
+  },
+  {
+   "id": "wr-02",
+   "title": "National symbols",
+   "minutes": 12,
+   "prompt": "Which animals and plants are Cambodia's national symbols? Why should they be protected?",
+   "parts": [
+    "When and how they were named",
+    "List them",
+    "Why they matter",
+    "Threats",
+    "What young people can do"
+   ],
+   "points": [
+    "Named by royal decree on 21 March 2005: seven animals and plants.",
+    "List: kouprey (animal), giant ibis (bird), royal turtle (reptile), giant barb (fish), sugar palm (tree), rumduol (flower), chicken egg banana (fruit).",
+    "They represent national identity and biodiversity; several are rare or threatened.",
+    "Threats: habitat loss, hunting, illegal trade, pollution.",
+    "Actions: support protected areas, avoid wildlife products, learn and teach others, plant native trees."
+   ],
+   "facts": [
+    "sym-012",
+    "sym-013",
+    "sym-014",
+    "sym-018",
+    "sym-020"
+   ]
+  },
+  {
+   "id": "wr-03",
+   "title": "Preah Vihear temple",
+   "minutes": 12,
+   "prompt": "Write what you know about the Temple of Preah Vihear: where it is, its history, and its international recognition.",
+   "parts": [
+    "Location",
+    "Who built it / what for",
+    "UNESCO",
+    "Court rulings",
+    "Why it matters to Cambodians"
+   ],
+   "points": [
+    "On a cliff of the Dangrek Mountains on the border with Thailand, in Preah Vihear province.",
+    "A Khmer Hindu temple dedicated to Shiva, built over several centuries of the Angkor era.",
+    "Inscribed on the UNESCO World Heritage List in 2008.",
+    "The International Court of Justice ruled in 1962 that the temple is in Cambodian territory, and in its 2013 interpretation said Cambodia has sovereignty over the whole promontory.",
+    "Symbol of Khmer civilisation and national pride; protect it and settle disputes peacefully through law."
+   ],
+   "facts": [
+    "wh-010",
+    "wh-011",
+    "wh-009",
+    "wh-012",
+    "wh-013"
+   ]
+  },
+  {
+   "id": "wr-04",
+   "title": "Road traffic accidents",
+   "minutes": 12,
+   "prompt": "Road traffic accidents are a serious problem in Cambodia. Explain the main causes and propose solutions.",
+   "parts": [
+    "Why it is a problem",
+    "Causes (people, roads, vehicles)",
+    "Effects",
+    "Solutions: individuals, families, government"
+   ],
+   "points": [
+    "Accidents kill and injure many people, often young motorbike riders; they cost families income and burden hospitals.",
+    "Causes: speeding, drink-driving, not wearing helmets, overtaking dangerously, not respecting traffic lights, overloaded vehicles, poor road conditions or lighting, unlicensed drivers.",
+    "Effects: deaths, disability, poverty, trauma, economic loss for the country.",
+    "Solutions: wear helmets (driver and passengers, as the 2015 Road Traffic Law requires), obey speed limits, never drink and drive, get a licence, road-safety education in schools, stricter enforcement, better roads."
+   ],
+   "facts": [
+    "civ-022",
+    "civ-023"
+   ]
+  },
+  {
+   "id": "wr-05",
+   "title": "Domestic violence",
+   "minutes": 12,
+   "prompt": "a) What is domestic violence? b) What are its causes? c) What forms does it take? d) What are its effects, and how can it be prevented?",
+   "parts": [
+    "Definition",
+    "Causes",
+    "Forms",
+    "Effects",
+    "Prevention and the law"
+   ],
+   "points": [
+    "Definition: violence or abuse by one member of a household against another (spouse, children, elderly relatives).",
+    "Causes: alcohol and drugs, poverty and debt, gambling, jealousy, low education, attitudes that accept violence or male dominance.",
+    "Forms: physical, psychological/emotional, sexual and economic violence.",
+    "Effects: injury, fear and depression, children dropping out of school or repeating the pattern, family breakdown.",
+    "Prevention: Cambodia's Law on the Prevention of Domestic Violence and the Protection of Victims (2005); report to local authorities and police; awareness campaigns; counselling; education on gender equality."
+   ],
+   "facts": [
+    "civ-021"
+   ]
+  },
+  {
+   "id": "wr-06",
+   "title": "Drugs and young people",
+   "minutes": 10,
+   "prompt": "Why are illegal drugs dangerous for young people, and how can drug use be prevented?",
+   "parts": [
+    "Harm to the person",
+    "Harm to family and society",
+    "How to refuse",
+    "Prevention"
+   ],
+   "points": [
+    "Health: addiction, mental illness, damage to the brain and body, overdose.",
+    "Social: crime, violence, school dropout, unemployment, family conflict, traffic accidents.",
+    "Refusing: say no clearly, give a reason, walk away, choose friends who don't use drugs, talk to a trusted adult.",
+    "Prevention: education at school and home, sport and youth activities, law enforcement against dealers, treatment and support for users rather than only punishment."
+   ],
+   "facts": []
+  },
+  {
+   "id": "wr-07",
+   "title": "Democracy, rights and duties",
+   "minutes": 12,
+   "prompt": "What is democracy? Describe the rights and duties of Cambodian citizens under the Constitution.",
+   "parts": [
+    "Definition of democracy",
+    "Cambodia's system",
+    "Rights",
+    "Duties",
+    "Limits of freedom"
+   ],
+   "points": [
+    "Democracy: government in which power comes from the people, who choose representatives in free elections; rule of law and respect for rights.",
+    "Cambodia: a Kingdom under a liberal multi-party democracy (Art. 1); National Assembly elected for 5 years; citizens aged 18+ can vote.",
+    "Rights: equality before the law, to vote and stand for election, freedom of expression, belief and assembly, education, work.",
+    "Duties: respect the Constitution and laws, pay taxes, defend the nation, protect public property and the environment.",
+    "Freedom has limits: it must not harm the rights of others, public order or national security."
+   ],
+   "facts": [
+    "gov-003",
+    "gov-041",
+    "gov-024"
+   ]
+  },
+  {
+   "id": "wr-08",
+   "title": "Constitutional monarchy",
+   "minutes": 10,
+   "prompt": "Explain what a constitutional monarchy is and describe the role of the King in Cambodia.",
+   "parts": [
+    "Definition",
+    "'Reigns but does not govern'",
+    "How the King is chosen",
+    "Roles of the King"
+   ],
+   "points": [
+    "A system where the monarch is head of state but power is exercised under a constitution by elected bodies.",
+    "Article 7: the King reigns but does not govern; this principle cannot be amended.",
+    "The monarchy is elective: the Royal Council of the Throne chooses the King within 7 days; candidates must be at least 30 and descend from King Ang Duong, King Norodom or King Sisowath.",
+    "Roles: symbol of unity and continuity, guarantor of independence and the Constitution, chairs the Supreme Council of the Magistracy, signs laws and appoints the Prime Minister after the election."
+   ],
+   "facts": [
+    "gov-004",
+    "gov-006",
+    "gov-007",
+    "gov-009",
+    "gov-010",
+    "gov-035"
+   ]
+  },
+  {
+   "id": "wr-09",
+   "title": "Protecting the environment",
+   "minutes": 10,
+   "prompt": "What is the environment? Why must it be protected, and whose responsibility is it?",
+   "parts": [
+    "Definition",
+    "Problems in Cambodia",
+    "Why protect it",
+    "Who is responsible and what they can do"
+   ],
+   "points": [
+    "Environment: everything around us, natural (air, water, soil, forests, wildlife) and human-made.",
+    "Problems: deforestation, plastic waste, water pollution, loss of wildlife, climate change causing floods and droughts.",
+    "Why: people depend on clean water, fish, forests and fertile soil; tourism and farming depend on nature.",
+    "Responsibility: everyone. Government (laws, protected areas such as Prey Lang), businesses (clean production), communities and individuals (reduce plastic, don't burn rubbish, plant trees)."
+   ],
+   "facts": [
+    "civ-027"
+   ]
+  },
+  {
+   "id": "wr-10",
+   "title": "Buddhism in Khmer life",
+   "minutes": 12,
+   "prompt": "Explain the Three Jewels and the Five Precepts, and describe the role of Buddhism and the pagoda in Khmer society.",
+   "parts": [
+    "Three Jewels",
+    "Five Precepts",
+    "Festivals",
+    "Role of the pagoda"
+   ],
+   "points": [
+    "Buddhism is the state religion (Art. 43); Cambodia follows Theravada Buddhism.",
+    "Three Jewels: the Buddha (teacher), the Dhamma (teaching), the Sangha (community of monks).",
+    "Five Precepts: no killing, no stealing, no sexual misconduct, no lying, no intoxicants.",
+    "Festivals: Pchum Ben (15 days honouring ancestors), Visak Bochea (the Buddha's birth, enlightenment and death), Meak Bochea.",
+    "Pagoda: a place of worship, moral teaching, community meetings and traditional education; monks give guidance and keep culture alive."
+   ],
+   "facts": [
+    "sym-023",
+    "civ-005",
+    "civ-006",
+    "sym-037"
+   ]
+  },
+  {
+   "id": "wr-11",
+   "title": "Education and development",
+   "minutes": 10,
+   "prompt": "Why is education important for Cambodia's development?",
+   "parts": [
+    "What the Constitution says",
+    "For the individual",
+    "For the economy",
+    "For society",
+    "What you will do"
+   ],
+   "points": [
+    "The Constitution says citizens shall receive at least 9 years of education, and public primary and secondary schools are free (Art. 68).",
+    "Individual: skills, better jobs and income, critical thinking.",
+    "Economy: skilled workers attract investment and move the economy from garments and farming to higher-value industries.",
+    "Society: better health, active citizens, less poverty and inequality.",
+    "Personal: study abroad, bring back knowledge, contribute to Cambodia (e.g. your field of study)."
+   ],
+   "facts": [
+    "civ-016"
+   ]
+  },
+  {
+   "id": "wr-12",
+   "title": "Cambodia–China cooperation",
+   "minutes": 12,
+   "prompt": "Describe relations between Cambodia and China and give examples of cooperation.",
+   "parts": [
+    "History of ties",
+    "Trade and investment",
+    "Infrastructure (Belt and Road)",
+    "Education and people-to-people",
+    "Benefits and challenges"
+   ],
+   "points": [
+    "Long friendship; diplomatic ties since 1958; described by both as 'ironclad' friends.",
+    "China is Cambodia's largest source of imports and a major investor; the Cambodia–China Free Trade Agreement and RCEP both took effect in 2022.",
+    "Belt and Road examples: Phnom Penh–Sihanoukville Expressway (2022), Siem Reap Angkor International Airport, Funan Techo Canal (groundbreaking 2024).",
+    "Education: Chinese Government Scholarships, Confucius Institutes, language learning.",
+    "Benefits: jobs, roads, trade; challenges: debt, environmental impact, balancing relations with other partners."
+   ],
+   "facts": [
+    "eco-028",
+    "eco-034",
+    "eco-008",
+    "eco-022",
+    "eco-023",
+    "eco-035",
+    "eco-037",
+    "eco-039"
+   ]
+  },
+  {
+   "id": "wr-13",
+   "title": "Cambodia in ASEAN",
+   "minutes": 10,
+   "prompt": "When did Cambodia join ASEAN, and what are the benefits of membership?",
+   "parts": [
+    "What ASEAN is",
+    "Cambodia's membership",
+    "Economic benefits",
+    "Political and social benefits"
+   ],
+   "points": [
+    "ASEAN: founded in 1967 (Bangkok Declaration); motto 'One Vision, One Identity, One Community'.",
+    "Cambodia joined on 30 April 1999 as the 10th member and has chaired ASEAN (most recently 2022).",
+    "Economic: free trade within the region, investment, tourism, part of RCEP.",
+    "Political/social: peace and dialogue among neighbours, a voice in regional affairs, education and youth exchanges."
+   ],
+   "facts": [
+    "eco-045",
+    "hist-061",
+    "eco-049",
+    "eco-050",
+    "eco-023"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,991 @@
+[
+  {
+    "id": "gov-001",
+    "topic": "government",
+    "sub": "Constitution",
+    "type": "mc",
+    "q": "On what date did the Constituent Assembly adopt the Constitution of the Kingdom of Cambodia?",
+    "choices": [
+      "23 October 1991",
+      "21 September 1993",
+      "24 September 1993",
+      "9 November 1953"
+    ],
+    "answer": "21 September 1993",
+    "explain": "It was adopted on 21 September 1993 and promulgated on 24 September 1993, now Constitution Day.",
+    "source": "https://www.wipo.int/wipolex/fr/legislation/details/5886",
+    "sourceName": "WIPO Lex: Constitution of Cambodia",
+    "source2": "https://peaceaccords.nd.edu/implementation/constitutional-reform-1993-9",
+    "sourceName2": "Peace Accords Matrix, Univ. of Notre Dame",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-002",
+    "topic": "government",
+    "sub": "Constitution",
+    "type": "mc",
+    "q": "The Constitution was promulgated on 24 September 1993. Which public holiday marks this?",
+    "choices": [
+      "Constitution Day",
+      "Coronation Day",
+      "Independence Day",
+      "Peace Day"
+    ],
+    "answer": "Constitution Day",
+    "explain": "24 September is a public holiday; the same day in 1993 Norodom Sihanouk became King again.",
+    "source": "https://www.wipo.int/wipolex/fr/legislation/details/5886",
+    "sourceName": "WIPO Lex: Constitution of Cambodia",
+    "source2": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+    "sourceName2": "Wikipedia: Norodom Sihanouk",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "gov-003",
+    "topic": "government",
+    "sub": "Constitution",
+    "type": "mc",
+    "q": "Under Article 1 of the Constitution, the King rules according to the Constitution and the principles of what?",
+    "choices": [
+      "Liberal multi-party democracy",
+      "Single-party socialism",
+      "Absolute monarchy",
+      "Federal republicanism"
+    ],
+    "answer": "Liberal multi-party democracy",
+    "explain": "Article 1 defines Cambodia as a Kingdom under a liberal multi-party democracy.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-004",
+    "topic": "government",
+    "sub": "Constitution",
+    "type": "short",
+    "q": "Which article of the Constitution states that 'The King of Cambodia reigns but does not govern'?",
+    "answer": "7",
+    "accept": [
+      "7",
+      "Article 7",
+      "Art. 7",
+      "seven"
+    ],
+    "explain": "Article 7 is the core of Cambodia's constitutional monarchy; Article 17 says it can never be amended.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-005",
+    "topic": "government",
+    "sub": "Constitution",
+    "type": "mc",
+    "q": "Which principle of the Constitution can never be amended?",
+    "choices": [
+      "The King reigns but does not govern",
+      "The National Assembly has 125 seats",
+      "Phnom Penh is the capital",
+      "The voting age is 18"
+    ],
+    "answer": "The King reigns but does not govern",
+    "explain": "Article 17 says the principle of Article 7, that the King reigns but does not govern, can never be amended.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "gov-006",
+    "topic": "government",
+    "sub": "Monarchy",
+    "type": "mc",
+    "q": "According to the Constitution, the Cambodian monarchy is what kind of regime?",
+    "choices": [
+      "A hereditary monarchy (eldest son succeeds)",
+      "An elected monarchy",
+      "An absolute monarchy",
+      "A rotating monarchy"
+    ],
+    "answer": "An elected monarchy",
+    "explain": "Article 10: the monarchy is elective and the King cannot appoint his own successor.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-007",
+    "topic": "government",
+    "sub": "Monarchy",
+    "type": "short",
+    "q": "Which body chooses a new King of Cambodia?",
+    "answer": "Royal Council of the Throne",
+    "accept": [
+      "Royal Council of the Throne",
+      "Council of the Throne",
+      "Throne Council",
+      "Royal Throne Council"
+    ],
+    "explain": "Under Article 13 the council must choose a new King within seven days of the throne becoming vacant.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "gov-008",
+    "topic": "government",
+    "sub": "Monarchy",
+    "type": "mc",
+    "q": "Within how many days must the Royal Council of the Throne choose a new King?",
+    "choices": [
+      "3 days",
+      "7 days",
+      "30 days",
+      "90 days"
+    ],
+    "answer": "7 days",
+    "explain": "Article 13 sets a limit of no more than seven days.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "gov-009",
+    "topic": "government",
+    "sub": "Monarchy",
+    "type": "short",
+    "q": "What is the minimum age to become King of Cambodia?",
+    "answer": "30",
+    "accept": [
+      "30",
+      "thirty",
+      "30 years"
+    ],
+    "explain": "Article 14: the King must be a member of the royal family, at least 30 years old.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-010",
+    "topic": "government",
+    "sub": "Monarchy",
+    "type": "mc",
+    "q": "The King must descend from King Ang Duong, King Norodom or which other king?",
+    "choices": [
+      "King Sisowath",
+      "King Jayavarman VII",
+      "King Suryavarman II",
+      "King Ponhea Yat"
+    ],
+    "answer": "King Sisowath",
+    "explain": "Article 14 names these three royal lines.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-011",
+    "topic": "government",
+    "sub": "Monarchy",
+    "type": "mc",
+    "q": "Which of these sits on the Royal Council of the Throne?",
+    "choices": [
+      "The chief monks of the two Buddhist orders",
+      "The Commander-in-Chief of the armed forces",
+      "The Governor of the National Bank",
+      "The Mayor of Phnom Penh"
+    ],
+    "answer": "The chief monks of the two Buddhist orders",
+    "explain": "Members: Senate and National Assembly presidents, the Prime Minister, the Mohanikay and Thammayut chief monks, and the 1st and 2nd vice-presidents of both houses.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "gov-012",
+    "topic": "government",
+    "sub": "King",
+    "type": "short",
+    "q": "Who is the current King of Cambodia?",
+    "answer": "Norodom Sihamoni",
+    "accept": [
+      "Norodom Sihamoni",
+      "Sihamoni",
+      "King Norodom Sihamoni",
+      "Preah Bat Norodom Sihamoni",
+      "នរោត្តម សីហមុនី"
+    ],
+    "explain": "King since October 2004, after his father Norodom Sihanouk abdicated.",
+    "km": "នរោត្តម សីហមុនី",
+    "source": "https://en.wikipedia.org/wiki/Norodom_Sihamoni",
+    "sourceName": "Wikipedia: Norodom Sihamoni",
+    "source2": "https://norodomsihamoni.org/en/news/2026-08-27_1",
+    "sourceName2": "Official website of King Norodom Sihamoni",
+    "date": "2026-08-27",
+    "level": 1
+  },
+  {
+    "id": "gov-013",
+    "topic": "government",
+    "sub": "King",
+    "type": "mc",
+    "q": "On what date was King Norodom Sihamoni crowned?",
+    "choices": [
+      "7 October 2004",
+      "14 October 2004",
+      "29 October 2004",
+      "24 September 1993"
+    ],
+    "answer": "29 October 2004",
+    "explain": "The Royal Council of the Throne chose him on 14 October 2004; he was crowned at the Royal Palace on 29 October.",
+    "source": "https://en.wikipedia.org/wiki/Norodom_Sihamoni",
+    "sourceName": "Wikipedia: Norodom Sihamoni",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "gov-014",
+    "topic": "government",
+    "sub": "King",
+    "type": "mc",
+    "q": "In what year was King Norodom Sihamoni born?",
+    "choices": [
+      "1941",
+      "1953",
+      "1955",
+      "1962"
+    ],
+    "answer": "1953",
+    "explain": "He was born in Phnom Penh on 14 May 1953, the year Cambodia gained independence.",
+    "source": "https://en.wikipedia.org/wiki/Norodom_Sihamoni",
+    "sourceName": "Wikipedia: Norodom Sihamoni",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-015",
+    "topic": "government",
+    "sub": "King",
+    "type": "mc",
+    "q": "In which city did Norodom Sihamoni study classical dance and music?",
+    "choices": [
+      "Paris",
+      "Prague",
+      "Moscow",
+      "Beijing"
+    ],
+    "answer": "Prague",
+    "explain": "He went to school in Prague and studied at the Academy of Performing Arts there (1971–1975).",
+    "source": "https://en.wikipedia.org/wiki/Norodom_Sihamoni",
+    "sourceName": "Wikipedia: Norodom Sihamoni",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-016",
+    "topic": "government",
+    "sub": "King",
+    "type": "mc",
+    "q": "Before becoming King, Norodom Sihamoni was Cambodia's permanent representative to which organisation?",
+    "choices": [
+      "ASEAN",
+      "UNESCO",
+      "the World Bank",
+      "the European Union"
+    ],
+    "answer": "UNESCO",
+    "explain": "He held the UNESCO post in Paris until 2004 and was earlier representative to the UN (1992–1993).",
+    "source": "https://en.wikipedia.org/wiki/Norodom_Sihamoni",
+    "sourceName": "Wikipedia: Norodom Sihamoni",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "gov-017",
+    "topic": "government",
+    "sub": "King Father",
+    "type": "short",
+    "q": "In what year did King Father Norodom Sihanouk die?",
+    "answer": "2012",
+    "accept": [
+      "2012"
+    ],
+    "explain": "He died on 15 October 2012; 15 October is now a public holiday in his memory.",
+    "source": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+    "sourceName": "Wikipedia: Norodom Sihanouk",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "gov-018",
+    "topic": "government",
+    "sub": "King Father",
+    "type": "mc",
+    "q": "In which city did King Father Norodom Sihanouk die?",
+    "choices": [
+      "Paris",
+      "Pyongyang",
+      "Beijing",
+      "Phnom Penh"
+    ],
+    "answer": "Beijing",
+    "explain": "He died in Beijing, China, on 15 October 2012, aged 89.",
+    "source": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+    "sourceName": "Wikipedia: Norodom Sihanouk",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-019",
+    "topic": "government",
+    "sub": "King Father",
+    "type": "mc",
+    "q": "On what date did King Norodom Sihanouk abdicate for the second time?",
+    "choices": [
+      "2 March 1955",
+      "24 September 1993",
+      "7 October 2004",
+      "15 October 2012"
+    ],
+    "answer": "7 October 2004",
+    "explain": "He first abdicated in 1955; his second reign lasted from 24 September 1993 to 7 October 2004.",
+    "source": "https://en.wikipedia.org/wiki/Norodom_Sihanouk",
+    "sourceName": "Wikipedia: Norodom Sihanouk",
+    "date": null,
+    "level": 3,
+    "note": "Some sources give 6 October 2004, the date of his abdication letter; it was announced on 7 October."
+  },
+  {
+    "id": "gov-020",
+    "topic": "government",
+    "sub": "Royal family",
+    "type": "mc",
+    "q": "What is the name of the Queen Mother, mother of King Sihamoni?",
+    "choices": [
+      "Norodom Monineath",
+      "Sisowath Kossamak",
+      "Norodom Buppha Devi",
+      "Norodom Arunrasmy"
+    ],
+    "answer": "Norodom Monineath",
+    "explain": "Queen Mother Norodom Monineath Sihanouk married Norodom Sihanouk in 1955.",
+    "source": "https://en.wikipedia.org/wiki/Norodom_Monineath",
+    "sourceName": "Wikipedia: Norodom Monineath",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "gov-021",
+    "topic": "government",
+    "sub": "Royal family",
+    "type": "mc",
+    "q": "In 2026 the Queen Mother Norodom Monineath celebrated which birthday?",
+    "choices": [
+      "80th",
+      "85th",
+      "90th",
+      "95th"
+    ],
+    "answer": "90th",
+    "explain": "Born on 18 June 1936; 18 June is a public holiday.",
+    "source": "https://library.dccam.org/poster/the-royal-kingdom-of-cambodia-marks-the-90th-birthday-of-her-majesty-norodom-monineath-sihanouk-june-18-2026/",
+    "sourceName": "DC-Cam Library",
+    "date": "2026-06-18",
+    "level": 3
+  },
+  {
+    "id": "gov-022",
+    "topic": "government",
+    "sub": "Parliament",
+    "type": "mc",
+    "q": "Cambodia's parliament is made up of which two chambers?",
+    "choices": [
+      "National Assembly and Senate",
+      "National Assembly and Council of Ministers",
+      "Senate and Constitutional Council",
+      "People's Congress and Senate"
+    ],
+    "answer": "National Assembly and Senate",
+    "explain": "It is bicameral: the elected National Assembly and the Senate.",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Cambodia)",
+    "sourceName": "Wikipedia: National Assembly (Cambodia)",
+    "source2": "https://en.wikipedia.org/wiki/Senate_(Cambodia)",
+    "sourceName2": "Wikipedia: Senate (Cambodia)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "gov-023",
+    "topic": "government",
+    "sub": "National Assembly",
+    "type": "short",
+    "q": "How many seats are there in the National Assembly?",
+    "answer": "125",
+    "accept": [
+      "125",
+      "one hundred twenty-five"
+    ],
+    "explain": "Members are elected by closed-list proportional representation in 25 constituencies.",
+    "source": "https://en.wikipedia.org/wiki/National_Assembly_(Cambodia)",
+    "sourceName": "Wikipedia: National Assembly (Cambodia)",
+    "source2": "https://cambodianess.com/article/official-results-for-the-2023-elections-cpp-120-seats-and-funcinpec-5-seats",
+    "sourceName2": "Cambodianess",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "gov-024",
+    "topic": "government",
+    "sub": "National Assembly",
+    "type": "mc",
+    "q": "What is the term of the National Assembly?",
+    "choices": [
+      "4 years",
+      "5 years",
+      "6 years",
+      "7 years"
+    ],
+    "answer": "5 years",
+    "explain": "Article 78 sets a five-year term; the next general election is due in 2028.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "source2": "https://en.wikipedia.org/wiki/National_Assembly_(Cambodia)",
+    "sourceName2": "Wikipedia: National Assembly (Cambodia)",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "gov-025",
+    "topic": "government",
+    "sub": "National Assembly",
+    "type": "mc",
+    "q": "Who is the President of the National Assembly?",
+    "choices": [
+      "Khuon Sudary",
+      "Heng Samrin",
+      "Say Chhum",
+      "Men Sam An"
+    ],
+    "answer": "Khuon Sudary",
+    "explain": "She took office on 22 August 2023, succeeding Heng Samrin.",
+    "source": "https://en.wikipedia.org/wiki/Khuon_Sudary",
+    "sourceName": "Wikipedia: Khuon Sudary",
+    "source2": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/19/cambodia039s-national-assembly-president-urges-asean-parliaments-to-act-over-thai-occupation-displaced-civilians",
+    "sourceName2": "The Star (19 Nov 2026)",
+    "date": "2026-11-19",
+    "level": 1
+  },
+  {
+    "id": "gov-026",
+    "topic": "government",
+    "sub": "National Assembly",
+    "type": "mc",
+    "q": "Khuon Sudary was the first woman to hold which post?",
+    "choices": [
+      "President of the National Assembly",
+      "Prime Minister",
+      "President of the Senate",
+      "Minister of Foreign Affairs"
+    ],
+    "answer": "President of the National Assembly",
+    "explain": "She became President of the National Assembly in August 2023.",
+    "source": "https://en.wikipedia.org/wiki/Khuon_Sudary",
+    "sourceName": "Wikipedia: Khuon Sudary",
+    "source2": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/19/cambodia039s-national-assembly-president-urges-asean-parliaments-to-act-over-thai-occupation-displaced-civilians",
+    "sourceName2": "The Star (19 Nov 2026)",
+    "date": "2026-11-19",
+    "level": 2
+  },
+  {
+    "id": "gov-027",
+    "topic": "government",
+    "sub": "Senate",
+    "type": "short",
+    "q": "How many seats does the Senate have?",
+    "answer": "62",
+    "accept": [
+      "62",
+      "sixty-two",
+      "sixty two"
+    ],
+    "explain": "58 are elected indirectly by commune councillors and National Assembly members; the King appoints 2 and the National Assembly elects 2.",
+    "source": "https://en.wikipedia.org/wiki/Senate_(Cambodia)",
+    "sourceName": "Wikipedia: Senate (Cambodia)",
+    "source2": "https://www.thestar.com.my/aseanplus/aseanplus-news/2024/04/03/cambodia039s-ex-pm-hun-sen-elected-as-senate-president",
+    "sourceName2": "The Star (3 Apr 2024)",
+    "date": "2024-04-03",
+    "level": 2
+  },
+  {
+    "id": "gov-028",
+    "topic": "government",
+    "sub": "Senate",
+    "type": "mc",
+    "q": "Who has been President of the Senate since April 2024?",
+    "choices": [
+      "Hun Sen",
+      "Say Chhum",
+      "Chea Sim",
+      "Hun Manet"
+    ],
+    "answer": "Hun Sen",
+    "explain": "All 62 senators voted for him on 3 April 2024. The Senate President acts as head of state when the King is away.",
+    "source": "https://www.thestar.com.my/aseanplus/aseanplus-news/2024/04/03/cambodia039s-ex-pm-hun-sen-elected-as-senate-president",
+    "sourceName": "The Star (3 Apr 2024)",
+    "source2": "https://en.wikipedia.org/wiki/Hun_Sen",
+    "sourceName2": "Wikipedia: Hun Sen",
+    "date": "2026-08-27",
+    "level": 1,
+    "note": "Still in office as of late August 2026 (royal audience reported by the Royal Palace)."
+  },
+  {
+    "id": "gov-029",
+    "topic": "government",
+    "sub": "Senate",
+    "type": "mc",
+    "q": "What is the term of a Cambodian senator?",
+    "choices": [
+      "4 years",
+      "5 years",
+      "6 years",
+      "9 years"
+    ],
+    "answer": "6 years",
+    "explain": "The Senate's term is six years, one year longer than the National Assembly's.",
+    "source": "https://en.wikipedia.org/wiki/Senate_(Cambodia)",
+    "sourceName": "Wikipedia: Senate (Cambodia)",
+    "source2": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName2": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-030",
+    "topic": "government",
+    "sub": "Senate",
+    "type": "mc",
+    "q": "How many senators are appointed directly by the King?",
+    "choices": [
+      "2",
+      "4",
+      "8",
+      "12"
+    ],
+    "answer": "2",
+    "explain": "The King appoints 2 and the National Assembly elects 2; the other 58 are elected indirectly.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "source2": "https://en.wikipedia.org/wiki/Senate_(Cambodia)",
+    "sourceName2": "Wikipedia: Senate (Cambodia)",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "gov-031",
+    "topic": "government",
+    "sub": "Senate",
+    "type": "mc",
+    "q": "In the February 2024 Senate election, the CPP won 55 of the 58 elected seats. Which party won the other 3?",
+    "choices": [
+      "Khmer Will Party",
+      "FUNCINPEC",
+      "Candlelight Party",
+      "Cambodia National Rescue Party"
+    ],
+    "answer": "Khmer Will Party",
+    "explain": "The election was held on 25 February 2024; only commune councillors and MPs vote.",
+    "source": "https://en.wikipedia.org/wiki/Senate_(Cambodia)",
+    "sourceName": "Wikipedia: Senate (Cambodia)",
+    "source2": "https://www.rfa.org/english/news/cambodia/senate-election-result-02262024152200.html",
+    "sourceName2": "Radio Free Asia",
+    "date": "2024-02-25",
+    "level": 3
+  },
+  {
+    "id": "gov-032",
+    "topic": "government",
+    "sub": "Senate",
+    "type": "mc",
+    "q": "When the King is absent, who acts as Head of State?",
+    "choices": [
+      "The President of the Senate",
+      "The Prime Minister",
+      "The President of the National Assembly",
+      "The Supreme Patriarch"
+    ],
+    "answer": "The President of the Senate",
+    "explain": "Article 30 gives the role of Acting Head of State to the Senate President.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-033",
+    "topic": "government",
+    "sub": "Constitutional Council",
+    "type": "short",
+    "q": "How many members does the Constitutional Council have?",
+    "answer": "9",
+    "accept": [
+      "9",
+      "nine"
+    ],
+    "explain": "The King, the National Assembly and the Supreme Council of the Magistracy each appoint three members, for nine-year terms.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "source2": "https://en.wikipedia.org/wiki/Constitutional_Council_(Cambodia)",
+    "sourceName2": "Wikipedia: Constitutional Council (Cambodia)",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-034",
+    "topic": "government",
+    "sub": "Constitutional Council",
+    "type": "mc",
+    "q": "Who appoints the members of the Constitutional Council?",
+    "choices": [
+      "The King, the National Assembly and the Supreme Council of the Magistracy (3 each)",
+      "The Prime Minister alone",
+      "The Senate alone",
+      "The voters, directly"
+    ],
+    "answer": "The King, the National Assembly and the Supreme Council of the Magistracy (3 each)",
+    "explain": "The council guarantees respect for the Constitution and interprets it and the laws.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "source2": "https://en.wikipedia.org/wiki/Constitutional_Council_(Cambodia)",
+    "sourceName2": "Wikipedia: Constitutional Council (Cambodia)",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "gov-035",
+    "topic": "government",
+    "sub": "Judiciary",
+    "type": "mc",
+    "q": "Who chairs the Supreme Council of the Magistracy?",
+    "choices": [
+      "The King",
+      "The Prime Minister",
+      "The Minister of Justice",
+      "The President of the Senate"
+    ],
+    "answer": "The King",
+    "explain": "Article 134 makes the King chairman of the council that oversees judges and prosecutors.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 3
+  },
+  {
+    "id": "gov-036",
+    "topic": "government",
+    "sub": "Prime Minister",
+    "type": "short",
+    "q": "Who is the Prime Minister of Cambodia?",
+    "answer": "Hun Manet",
+    "accept": [
+      "Hun Manet",
+      "Samdech Hun Manet",
+      "ហ៊ុន ម៉ាណែត"
+    ],
+    "explain": "He was confirmed by the National Assembly and sworn in on 22 August 2023, succeeding his father Hun Sen.",
+    "source": "https://pressocm.gov.kh/en/archives/category/general-news/page/2",
+    "sourceName": "Press and Quick Reaction Unit, Office of the Council of Ministers",
+    "source2": "https://www.aljazeera.com/news/2023/8/22/cambodian-parliamentarians-elect-hun-sens-son-hun-manet-as-new-pm",
+    "sourceName2": "Al Jazeera (22 Aug 2023)",
+    "date": "2026-11-26",
+    "level": 1
+  },
+  {
+    "id": "gov-037",
+    "topic": "government",
+    "sub": "Prime Minister",
+    "type": "mc",
+    "q": "On what date was Hun Manet confirmed as Prime Minister by the National Assembly?",
+    "choices": [
+      "23 July 2023",
+      "7 August 2023",
+      "22 August 2023",
+      "24 September 2023"
+    ],
+    "answer": "22 August 2023",
+    "explain": "The King had named him on 7 August 2023; the Assembly vote and swearing-in were on 22 August.",
+    "source": "https://www.aljazeera.com/news/2023/8/22/cambodian-parliamentarians-elect-hun-sens-son-hun-manet-as-new-pm",
+    "sourceName": "Al Jazeera (22 Aug 2023)",
+    "date": "2023-08-22",
+    "level": 2
+  },
+  {
+    "id": "gov-038",
+    "topic": "government",
+    "sub": "Prime Minister",
+    "type": "mc",
+    "q": "Hun Sen became Prime Minister of Cambodia in which year?",
+    "choices": [
+      "1979",
+      "1985",
+      "1993",
+      "1998"
+    ],
+    "answer": "1985",
+    "explain": "He served from 14 January 1985 to 22 August 2023 (Second Prime Minister 1993–1998).",
+    "source": "https://en.wikipedia.org/wiki/Hun_Sen",
+    "sourceName": "Wikipedia: Hun Sen",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-039",
+    "topic": "government",
+    "sub": "Elections",
+    "type": "mc",
+    "q": "How many National Assembly seats did the Cambodian People's Party (CPP) win in the July 2023 election?",
+    "choices": [
+      "68",
+      "100",
+      "120",
+      "125"
+    ],
+    "answer": "120",
+    "explain": "The NEC's official results (5 Aug 2023) gave the CPP 120 of 125 seats.",
+    "source": "https://cambodianess.com/article/official-results-for-the-2023-elections-cpp-120-seats-and-funcinpec-5-seats",
+    "sourceName": "Cambodianess",
+    "date": "2023-08-05",
+    "level": 1
+  },
+  {
+    "id": "gov-040",
+    "topic": "government",
+    "sub": "Elections",
+    "type": "mc",
+    "q": "Which party won the remaining 5 seats in the 2023 National Assembly election?",
+    "choices": [
+      "FUNCINPEC",
+      "Candlelight Party",
+      "Khmer Will Party",
+      "Grassroots Democratic Party"
+    ],
+    "answer": "FUNCINPEC",
+    "explain": "The royalist FUNCINPEC won 5 seats; the Candlelight Party had been barred from running.",
+    "source": "https://cambodianess.com/article/official-results-for-the-2023-elections-cpp-120-seats-and-funcinpec-5-seats",
+    "sourceName": "Cambodianess",
+    "date": "2023-08-05",
+    "level": 2
+  },
+  {
+    "id": "gov-041",
+    "topic": "government",
+    "sub": "Elections",
+    "type": "short",
+    "q": "What is the minimum voting age in Cambodia?",
+    "answer": "18",
+    "accept": [
+      "18",
+      "eighteen"
+    ],
+    "explain": "Article 34: Khmer citizens of either sex aged at least 18 have the right to vote.",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 1
+  },
+  {
+    "id": "gov-042",
+    "topic": "government",
+    "sub": "Local government",
+    "type": "mc",
+    "q": "Under the Constitution, what is the lowest level of administrative division?",
+    "choices": [
+      "Villages (phum)",
+      "Communes (khum) / sangkats",
+      "Districts (srok)",
+      "Provinces (khaet)"
+    ],
+    "answer": "Communes (khum) / sangkats",
+    "explain": "The country is divided into the capital, provinces, municipalities, districts (srok/khan) and communes (khum/sangkat).",
+    "source": "https://www.constituteproject.org/constitution/Cambodia_2008",
+    "sourceName": "Constitute Project: Constitution of Cambodia",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-043",
+    "topic": "government",
+    "sub": "Local government",
+    "type": "mc",
+    "q": "On what date are the next (6th-mandate) commune/sangkat council elections scheduled?",
+    "choices": [
+      "5 June 2026",
+      "6 June 2027",
+      "23 July 2028",
+      "25 February 2030"
+    ],
+    "answer": "6 June 2027",
+    "explain": "The date was set in January 2026; the previous commune elections were held on 5 June 2022.",
+    "source": "https://www.nec.gov.kh/english/content/press-release-election-communesangkat-councils-6th-mandate-be-held-sunday-6th-june-2027",
+    "sourceName": "National Election Committee (NEC)",
+    "source2": "https://akp.gov.kh/post/detail/359433",
+    "sourceName2": "Agence Kampuchea Presse (AKP)",
+    "date": "2026-01-19",
+    "level": 2
+  },
+  {
+    "id": "gov-044",
+    "topic": "government",
+    "sub": "Local government",
+    "type": "mc",
+    "q": "In what year were the last (5th-mandate) commune/sangkat elections held?",
+    "choices": [
+      "2017",
+      "2020",
+      "2022",
+      "2023"
+    ],
+    "answer": "2022",
+    "explain": "They were held on 5 June 2022; the next are set for 6 June 2027.",
+    "source": "https://cambodianess.com/article/opposition-urges-freer-political-space-as-anfrel-reviews-pre-election-environment",
+    "sourceName": "Cambodianess",
+    "source2": "https://www.nec.gov.kh/english/content/press-release-election-communesangkat-councils-6th-mandate-be-held-sunday-6th-june-2027",
+    "sourceName2": "National Election Committee (NEC)",
+    "date": null,
+    "level": 2
+  },
+  {
+    "id": "gov-045",
+    "topic": "government",
+    "sub": "Government strategy",
+    "type": "mc",
+    "q": "What is the name of the main socio-economic strategy launched by Hun Manet's government in August 2023?",
+    "choices": [
+      "Rectangular Strategy",
+      "Pentagonal Strategy",
+      "Triangle Strategy",
+      "Hexagonal Strategy"
+    ],
+    "answer": "Pentagonal Strategy",
+    "explain": "Pentagonal Strategy Phase I (2023–2028) is built on growth, employment, equity, efficiency and sustainability.",
+    "source": "https://leap.unep.org/en/countries/kh/national-legislation/pentagonal-strategy-phase-i-growth-employment-equity-efficiency",
+    "sourceName": "UNEP LEAP: Pentagonal Strategy Phase I",
+    "source2": "https://m.phnompenhpost.com/national-politics/manet-unveils-first-phase-pentagonal-strategy-goals",
+    "sourceName2": "Phnom Penh Post",
+    "date": "2023-08-24",
+    "level": 2
+  },
+  {
+    "id": "gov-046",
+    "topic": "government",
+    "sub": "Government strategy",
+    "type": "mc",
+    "q": "The Pentagonal Strategy replaced which earlier four-phase strategy of the Royal Government?",
+    "choices": [
+      "Rectangular Strategy",
+      "Triangle Strategy",
+      "Square Strategy",
+      "Industrial Development Policy"
+    ],
+    "answer": "Rectangular Strategy",
+    "explain": "The Rectangular Strategy (four phases) guided Hun Sen's governments before 2023.",
+    "source": "https://leap.unep.org/en/countries/kh/national-legislation/pentagonal-strategy-phase-i-growth-employment-equity-efficiency",
+    "sourceName": "UNEP LEAP: Pentagonal Strategy Phase I",
+    "date": "2023-08-24",
+    "level": 2
+  },
+  {
+    "id": "gov-047",
+    "topic": "government",
+    "sub": "Government strategy",
+    "type": "mc",
+    "q": "By what year does Cambodia aim to become a high-income country?",
+    "choices": [
+      "2030",
+      "2040",
+      "2050",
+      "2063"
+    ],
+    "answer": "2050",
+    "explain": "The goals: upper-middle-income by 2030 and high-income by 2050 (Cambodia Vision 2050).",
+    "source": "https://leap.unep.org/en/countries/kh/national-legislation/pentagonal-strategy-phase-i-growth-employment-equity-efficiency",
+    "sourceName": "UNEP LEAP: Pentagonal Strategy Phase I",
+    "source2": "https://m.phnompenhpost.com/national-politics/manet-unveils-first-phase-pentagonal-strategy-goals",
+    "sourceName2": "Phnom Penh Post",
+    "date": "2023-08-24",
+    "level": 2
+  },
+  {
+    "id": "gov-048",
+    "topic": "government",
+    "sub": "Constitutional amendments",
+    "type": "mc",
+    "q": "A 2021 constitutional amendment requires the Prime Minister and the presidents of the National Assembly, Senate and Constitutional Council to hold what?",
+    "choices": [
+      "Only Cambodian nationality",
+      "A doctoral degree",
+      "Royal blood",
+      "Membership of the ruling party"
+    ],
+    "answer": "Only Cambodian nationality",
+    "explain": "Passed unanimously by the National Assembly in October 2021; critics said it targeted the dual-national opposition leader Sam Rainsy.",
+    "source": "https://thediplomat.com/2021/10/cambodia-tweaks-constitution-to-block-dual-citizens-from-top-posts",
+    "sourceName": "The Diplomat",
+    "source2": "https://www.jurist.org/news/2021/10/cambodia-parliament-adopts-constitutional-amendments-prohibiting-dual-citizenship-for-top-leaders/",
+    "sourceName2": "JURIST",
+    "date": "2021-10-25",
+    "level": 3,
+    "note": "This was the 2021 amendment, not 2022."
+  },
+  {
+    "id": "gov-049",
+    "topic": "government",
+    "sub": "Constitutional amendments",
+    "type": "mc",
+    "q": "In July 2025 Cambodia amended Article 33 of the Constitution. What does the change allow?",
+    "choices": [
+      "Revoking Khmer nationality as set by law",
+      "Lowering the voting age to 16",
+      "Extending the King's powers",
+      "Abolishing the Senate"
+    ],
+    "answer": "Revoking Khmer nationality as set by law",
+    "explain": "The National Assembly passed it on 11 July 2025 and the Senate on 14 July 2025; critics warned it could be used against dissidents.",
+    "source": "https://www.aljazeera.com/news/2025/7/11/cambodia-passes-constitutional-change-allowing-govt-to-revoke-citizenship",
+    "sourceName": "Al Jazeera",
+    "source2": "https://akp.gov.kh/post/detail/342129",
+    "sourceName2": "Agence Kampuchea Presse (AKP)",
+    "date": "2025-07-14",
+    "level": 3
+  },
+  {
+    "id": "gov-050",
+    "topic": "government",
+    "sub": "Ministries",
+    "type": "mc",
+    "q": "Who is Cambodia's Minister of Education, Youth and Sport (also a Deputy Prime Minister)?",
+    "choices": [
+      "Hang Chuon Naron",
+      "Hun Many",
+      "Sok Chenda Sophea",
+      "Phoeurng Sackona"
+    ],
+    "answer": "Hang Chuon Naron",
+    "explain": "He holds the post in Hun Manet's government and is also a Deputy Prime Minister; MoEYS runs the CSC scholarship selection exam.",
+    "source": "https://cambodianess.com/article/moeys-to-strengthen-french-language-skills-of-primary-and-secondary-educators",
+    "sourceName": "Cambodianess (5 Sep 2026)",
+    "source2": "https://vps.akp.gov.kh/post/detail/370645",
+    "sourceName2": "Agence Kampuchea Presse (AKP)",
+    "date": "2026-09-05",
+    "level": 1
+  }
+]
